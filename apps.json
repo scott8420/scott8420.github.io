@@ -67,7 +67,23 @@
         "arch": "fontconfig freetype2 zlib hunspell poppler-glib libtiff",
         "note": "Hunspell, Poppler and libtiff are optional; without them the matching feature is left out."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "composix-hero.jpg",
+          "alt": "Composix showing a 273-page book as pages and spreads, with masters and the page inspector",
+          "caption": null
+        },
+        {
+          "file": "composix-02.jpg",
+          "alt": "Composix editing a two-page spread of set text, with the styles list and a runt line flagged",
+          "caption": "Editing a spread: threaded text on the baseline grid, styles, and a runt flagged as you set"
+        },
+        {
+          "file": "composix-03.jpg",
+          "alt": "Composix's About window over the pages view",
+          "caption": "The About window"
+        }
+      ]
     },
     {
       "slug": "granjon",
