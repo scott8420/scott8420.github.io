@@ -458,7 +458,28 @@
         "debian": "libwebkitgtk-6.0-dev zlib1g-dev",
         "arch": "webkitgtk-6.0 zlib"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "kaflip-hero.jpg",
+          "alt": "Ka-flip's Reader: The Return of Tarzan set as a justified two-page spread, with chapter, page and text size controls below",
+          "caption": "Reader: a book laid out as a real two-page spread"
+        },
+        {
+          "file": "kaflip-02.jpg",
+          "alt": "Ka-flip's Library: a grid of book covers with reading progress bars, search, sort and Add folder",
+          "caption": "Library: every book on your shelves, with progress"
+        },
+        {
+          "file": "kaflip-03.jpg",
+          "alt": "Ka-flip's full-screen focus mode: nothing on screen but two columns of text",
+          "caption": "Focus mode: just the words, full screen"
+        },
+        {
+          "file": "kaflip-04.jpg",
+          "alt": "Ka-flip's reading settings: Day, Sepia, Night and Paper themes, fonts, size, line height, alignment and hyphenation, with a live preview",
+          "caption": "Reading settings with a live preview, per book or for all"
+        }
+      ]
     },
     {
       "slug": "folio",

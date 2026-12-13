@@ -13,8 +13,9 @@
 <meta property="og:title" content="Ka-flip: EPUB reader with a library shelf, immersion mode and reading styles">
 <meta property="og:description" content="EPUB reader with a library shelf, immersion mode and reading styles.">
 <meta property="og:url" content="https://scott8420.github.io/apps/kaflip/">
+<meta property="og:image" content="https://scott8420.github.io/apps/kaflip/kaflip-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Ka-flip", "description": "EPUB reader with a library shelf, immersion mode and reading styles.", "operatingSystem": "Linux", "applicationCategory": "Books & Writing", "url": "https://scott8420.github.io/apps/kaflip/", "codeRepository": "https://github.com/scott8420/kaflip", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Ka-flip", "description": "EPUB reader with a library shelf, immersion mode and reading styles.", "operatingSystem": "Linux", "applicationCategory": "Books & Writing", "url": "https://scott8420.github.io/apps/kaflip/", "codeRepository": "https://github.com/scott8420/kaflip", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/kaflip/kaflip-hero.jpg"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics">Graphics &amp; Design</a><a href="../../#books" aria-current="true">Books &amp; Writing</a><a href="../../#system">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance">Finance</a></nav></div></header>
@@ -26,13 +27,14 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/kaflip">Source on GitHub</a></div>
   </div>
-  
+  <div class="hero-shot"><a href="kaflip-hero.jpg"><img src="kaflip-hero.jpg" alt="Ka-flip&#x27;s Reader: The Return of Tarzan set as a justified two-page spread, with chapter, page and text size controls below"></a></div>
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Ka-flip is an EPUB reader for GNOME with a library shelf of covers, an immersion mode where the chrome fades away, and your own reading style: fonts, size, line height, margins and colours, with named presets and per-book overrides.</p>
 <p>It also converts EPUBs to ODT, RTF and DOCX as a clean manuscript in named styles, with a page break per chapter, the cover and pictures, and a contents index, from the app or from the command line with kaflip-convert.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#books">Books &amp; Writing</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/kaflip">scott8420/kaflip</a></dd></div></dl></aside>
   </div>
-  
+  <h2 class="sec">Screenshots</h2>
+<div class="gallery"><figure><a href="kaflip-02.jpg"><img src="kaflip-02.jpg" alt="Ka-flip&#x27;s Library: a grid of book covers with reading progress bars, search, sort and Add folder" loading="lazy"></a><figcaption>Library: every book on your shelves, with progress</figcaption></figure><figure><a href="kaflip-03.jpg"><img src="kaflip-03.jpg" alt="Ka-flip&#x27;s full-screen focus mode: nothing on screen but two columns of text" loading="lazy"></a><figcaption>Focus mode: just the words, full screen</figcaption></figure><figure><a href="kaflip-04.jpg"><img src="kaflip-04.jpg" alt="Ka-flip&#x27;s reading settings: Day, Sepia, Night and Paper themes, fonts, size, line height, alignment and hyphenation, with a live preview" loading="lazy"></a><figcaption>Reading settings with a live preview, per book or for all</figcaption></figure></div>
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ webkitgtk6.0-devel zlib-ng-compat-devel</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libwebkitgtk-6.0-dev zlib1g-dev</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc webkitgtk-6.0 zlib</code></pre></div></div></div></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/kaflip
