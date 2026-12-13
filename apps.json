@@ -110,7 +110,23 @@
         "arch": "libxml2 brotli",
         "note": "Clipper2 is fetched by CMake on the first configure (network needed once)."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "granjon-hero.jpg",
+          "alt": "Granjon's glyph overview of TeX Gyre Termes, grouped by Unicode block, with the font's names and vertical metrics beside it",
+          "caption": null
+        },
+        {
+          "file": "granjon-02.jpg",
+          "alt": "Granjon's glyph editor with the outline of a capital G, its points and handles, metric lines and the glyph's metrics and transform panel",
+          "caption": "The glyph editor: outlines, metric lines, side bearings and transforms"
+        },
+        {
+          "file": "granjon-03.jpg",
+          "alt": "Granjon's About window over the glyph overview",
+          "caption": "The About window"
+        }
+      ]
     },
     {
       "slug": "curvz",
