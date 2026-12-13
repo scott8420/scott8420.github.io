@@ -289,7 +289,28 @@
         "arch": "libepoxy glm glib2",
         "note": "Optional: ffmpeg, to make the Space fly-through video."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "noodle-hero.jpg",
+          "alt": "Noodle's canvas: a mind map of the HSV colour model, with ideas around a central thought and a hue wheel container",
+          "caption": null
+        },
+        {
+          "file": "noodle-02.jpg",
+          "alt": "Noodle's Space view: the same map in 3D, with containers as glowing spheres and an orbit control",
+          "caption": "Space: fly around the map in 3D"
+        },
+        {
+          "file": "noodle-03.jpg",
+          "alt": "Noodle's Outline view: the map as an indented list with each idea's notes and kind",
+          "caption": "Outline: the whole map as a list"
+        },
+        {
+          "file": "noodle-04.jpg",
+          "alt": "Noodle's Board view: every idea as a card with its kind and thread count",
+          "caption": "Board: every idea as a card"
+        }
+      ]
     },
     {
       "slug": "optik",
