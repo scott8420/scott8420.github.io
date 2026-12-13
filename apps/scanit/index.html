@@ -13,8 +13,9 @@
 <meta property="og:title" content="Scanit: Book scanning on an AirScan (eSCL) flatbed, page after page, with no vendor driver">
 <meta property="og:description" content="Book scanning on an AirScan (eSCL) flatbed, page after page, with no vendor driver.">
 <meta property="og:url" content="https://scott8420.github.io/apps/scanit/">
+<meta property="og:image" content="https://scott8420.github.io/apps/scanit/scanit-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Scanit", "description": "Book scanning on an AirScan (eSCL) flatbed, page after page, with no vendor driver.", "operatingSystem": "Linux", "applicationCategory": "Books & Writing", "url": "https://scott8420.github.io/apps/scanit/", "codeRepository": "https://github.com/scott8420/scanit", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Scanit", "description": "Book scanning on an AirScan (eSCL) flatbed, page after page, with no vendor driver.", "operatingSystem": "Linux", "applicationCategory": "Books & Writing", "url": "https://scott8420.github.io/apps/scanit/", "codeRepository": "https://github.com/scott8420/scanit", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/scanit/scanit-hero.jpg"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics">Graphics &amp; Design</a><a href="../../#books" aria-current="true">Books &amp; Writing</a><a href="../../#system">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance">Finance</a></nav></div></header>
@@ -26,13 +27,14 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/scanit">Source on GitHub</a></div>
   </div>
-  
+  <div class="hero-shot"><a href="scanit-hero.jpg"><img src="scanit-hero.jpg" alt="Scanit&#x27;s Scan page: the whole-glass frame, scan type, resolution, corrections, file naming and the big Scan button"></a></div>
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Scanit drives a network AirScan (eSCL) flatbed, such as the Epson ET-8550, with no vendor driver. It finds the scanner on the network, reads what it can do, and scans to PNG, TIFF or JPEG.</p>
 <p>It is built for whole books. A preview finds the book on the glass and suggests the crop, continuous scanning counts down while you turn the page, files are numbered without ever overwriting, and every choice can be undone.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#books">Books &amp; Writing</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/scanit">scott8420/scanit</a></dd></div></dl></aside>
   </div>
-  
+  <h2 class="sec">Screenshots</h2>
+<div class="gallery"><figure><a href="scanit-02.jpg"><img src="scanit-02.jpg" alt="Scanit&#x27;s Scanner page: glass size, resolutions, colour modes, formats and eSCL version read straight from the scanner" loading="lazy"></a><figcaption>Scanner: what the scanner says it can do, over eSCL</figcaption></figure></div>
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ libsoup3-devel avahi-devel</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libsoup-3.0-dev libavahi-client-dev</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc libsoup3 avahi</code></pre></div></div></div></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/scanit

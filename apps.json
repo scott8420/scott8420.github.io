@@ -421,7 +421,18 @@
         "debian": "libsoup-3.0-dev libavahi-client-dev",
         "arch": "libsoup3 avahi"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "scanit-hero.jpg",
+          "alt": "Scanit's Scan page: the whole-glass frame, scan type, resolution, corrections, file naming and the big Scan button",
+          "caption": "Scan: set it once, then page after page"
+        },
+        {
+          "file": "scanit-02.jpg",
+          "alt": "Scanit's Scanner page: glass size, resolutions, colour modes, formats and eSCL version read straight from the scanner",
+          "caption": "Scanner: what the scanner says it can do, over eSCL"
+        }
+      ]
     },
     {
       "slug": "kaflip",
