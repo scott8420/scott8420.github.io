@@ -337,7 +337,18 @@
         "arch": "tesseract leptonica libzip hunspell",
         "note": "Plus a Tesseract language pack, e.g. tesseract-langpack-eng (Fedora), tesseract-ocr-eng (Debian), tesseract-data-eng (Arch)."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "optik-hero.jpg",
+          "alt": "Optik proofing a scanned pulp magazine spread: page list on the left, the scan with its text areas in the middle, and the editable text with uncertain words highlighted on the right",
+          "caption": null
+        },
+        {
+          "file": "optik-02.jpg",
+          "alt": "Optik's About window over a scanned spread, naming the Tesseract version",
+          "caption": "The About window"
+        }
+      ]
     },
     {
       "slug": "quire",

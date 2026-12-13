@@ -13,8 +13,9 @@
 <meta property="og:title" content="Optik: OCR workbench for scanned books: Tesseract reads, you proof, it exports to ODT">
 <meta property="og:description" content="OCR workbench for scanned books: Tesseract reads, you proof, it exports to ODT.">
 <meta property="og:url" content="https://scott8420.github.io/apps/optik/">
+<meta property="og:image" content="https://scott8420.github.io/apps/optik/optik-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Optik", "description": "OCR workbench for scanned books: Tesseract reads, you proof, it exports to ODT.", "operatingSystem": "Linux", "applicationCategory": "Books & Writing", "url": "https://scott8420.github.io/apps/optik/", "codeRepository": "https://github.com/scott8420/optik", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Optik", "description": "OCR workbench for scanned books: Tesseract reads, you proof, it exports to ODT.", "operatingSystem": "Linux", "applicationCategory": "Books & Writing", "url": "https://scott8420.github.io/apps/optik/", "codeRepository": "https://github.com/scott8420/optik", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/optik/optik-hero.jpg"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics">Graphics &amp; Design</a><a href="../../#books" aria-current="true">Books &amp; Writing</a><a href="../../#system">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance">Finance</a></nav></div></header>
@@ -26,13 +27,14 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/optik">Source on GitHub</a></div>
   </div>
-  
+  <div class="hero-shot"><a href="optik-hero.jpg"><img src="optik-hero.jpg" alt="Optik proofing a scanned pulp magazine spread: page list on the left, the scan with its text areas in the middle, and the editable text with uncertain words highlighted on the right"></a></div>
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Optik is an OCR workbench for scanned books. Tesseract proposes the areas of each page and their text; you adjust what is wrong and proof what is uncertain, with the page always in view beside the text.</p>
 <p>It splits two-page spreads, straightens and cleans pages before reading, keeps italics and drop caps, spell-checks in the book&#x27;s own languages, and exports the finished book to ODT for LibreOffice Writer.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#books">Books &amp; Writing</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/optik">scott8420/optik</a></dd></div></dl></aside>
   </div>
-  
+  <h2 class="sec">Screenshots</h2>
+<div class="gallery"><figure><a href="optik-02.jpg"><img src="optik-02.jpg" alt="Optik&#x27;s About window over a scanned spread, naming the Tesseract version" loading="lazy"></a><figcaption>The About window</figcaption></figure></div>
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ tesseract-devel leptonica-devel libzip-devel hunspell-devel</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libtesseract-dev libleptonica-dev libzip-dev libhunspell-dev</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc tesseract leptonica libzip hunspell</code></pre></div></div></div><p class="note">Plus a Tesseract language pack, e.g. tesseract-langpack-eng (Fedora), tesseract-ocr-eng (Debian), tesseract-data-eng (Arch).</p></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/optik
