@@ -13,9 +13,8 @@
 <meta property="og:title" content="Lookit: A quick look at PDFs and pictures: mark up, rearrange and sign PDFs">
 <meta property="og:description" content="A quick look at PDFs and pictures: mark up, rearrange and sign PDFs.">
 <meta property="og:url" content="https://scott8420.github.io/apps/lookit/">
-<meta property="og:image" content="https://scott8420.github.io/apps/lookit/lookit-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lookit", "description": "A quick look at PDFs and pictures: mark up, rearrange and sign PDFs.", "operatingSystem": "Linux", "applicationCategory": "Graphics & Design", "url": "https://scott8420.github.io/apps/lookit/", "codeRepository": "https://github.com/scott8420/lookit", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/lookit/lookit-hero.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lookit", "description": "A quick look at PDFs and pictures: mark up, rearrange and sign PDFs.", "operatingSystem": "Linux", "applicationCategory": "Graphics & Design", "url": "https://scott8420.github.io/apps/lookit/", "codeRepository": "https://github.com/scott8420/lookit", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics" aria-current="true">Graphics &amp; Design</a><a href="../../#books">Books &amp; Writing</a><a href="../../#system">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance">Finance</a></nav></div></header>
@@ -27,14 +26,13 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/lookit">Source on GitHub</a></div>
   </div>
-  <div class="hero-shot"><a href="lookit-hero.jpg"><img src="lookit-hero.jpg" alt="Lookit showing an EPUB as a two-page spread, with page thumbnails down the side"></a></div>
+  
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Lookit is a quick look at PDFs and pictures for GNOME, in the spirit of macOS Preview. Pages show paged or continuous, with zoom, fit width or window, thumbnails, find and recent files; DjVu opens too.</p>
 <p>Rotate, delete, duplicate and drag pages to rearrange them, insert pages from other files, combine or extract, and sign: draw your signature once, or import it from paper, and place it on any page. Every change can be undone, and Save writes the PDF with qpdf.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#graphics">Graphics &amp; Design</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/lookit">scott8420/lookit</a></dd></div></dl></aside>
   </div>
-  <h2 class="sec">Screenshots</h2>
-<div class="gallery"><figure><a href="lookit-02.jpg"><img src="lookit-02.jpg" alt="Lookit&#x27;s home screen with an Open button and a grid of recent PDFs, pictures and EPUBs" loading="lazy"></a><figcaption>Home: open a file or pick up a recent one</figcaption></figure><figure><a href="lookit-03.jpg"><img src="lookit-03.jpg" alt="Lookit viewing a book cover picture, with rotate, flip, crop and save tools above it" loading="lazy"></a><figcaption>Pictures: rotate, flip, crop and save</figcaption></figure><figure><a href="lookit-04.jpg"><img src="lookit-04.jpg" alt="Lookit&#x27;s About window over a two-page spread" loading="lazy"></a><figcaption>The About window</figcaption></figure></div>
+  
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ poppler-glib-devel qpdf-devel djvulibre-devel</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libpoppler-glib-dev libqpdf-dev libdjvulibre-dev</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc poppler-glib qpdf djvulibre</code></pre></div></div></div></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/lookit
