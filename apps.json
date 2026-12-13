@@ -183,7 +183,28 @@
         "debian": "libpoppler-glib-dev libqpdf-dev libdjvulibre-dev",
         "arch": "poppler-glib qpdf djvulibre"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "lookit-hero.jpg",
+          "alt": "Lookit showing an EPUB as a two-page spread, with page thumbnails down the side",
+          "caption": null
+        },
+        {
+          "file": "lookit-02.jpg",
+          "alt": "Lookit's home screen with an Open button and a grid of recent PDFs, pictures and EPUBs",
+          "caption": "Home: open a file or pick up a recent one"
+        },
+        {
+          "file": "lookit-03.jpg",
+          "alt": "Lookit viewing a book cover picture, with rotate, flip, crop and save tools above it",
+          "caption": "Pictures: rotate, flip, crop and save"
+        },
+        {
+          "file": "lookit-04.jpg",
+          "alt": "Lookit's About window over a two-page spread",
+          "caption": "The About window"
+        }
+      ]
     },
     {
       "slug": "photos",
@@ -205,7 +226,13 @@
         "aarch64"
       ],
       "build": {},
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "photos-hero.jpg",
+          "alt": "Photos' full-size viewer showing a painting, with zoom, edit and slideshow controls",
+          "caption": null
+        }
+      ]
     },
     {
       "slug": "jot",
