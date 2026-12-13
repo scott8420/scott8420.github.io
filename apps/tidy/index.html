@@ -63,12 +63,25 @@ a { color:var(--accent); }
     <div class="eyebrow">System &amp; Utilities</div>
     <h1>Tidy</h1>
     <p class="lede">File retention and placement, safely and undoably.</p>
-    <div class="badges"><span class="badge dev">In development</span><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
+    <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
     
+    <h2 class="sec">Overview</h2>
+<div class="prose"><p>Tidy knows how long each file in your home folder should live and where it belongs, and acts on it only with your say-so. Every file gets a retention level; the undecided wait in the Closet until you decide, and projects move whole, keeping their tree.</p>
+<p>Every move is a previewed plan, done safely and undoably through latch, the same door Rouster uses. Tidy keeps its own catalog of what it has seen, and nothing is removed until it is archived, cataloged and on backup media.</p></div>
     
-    
-    <h2 class="sec">Status</h2>
-<p class="prose">In development. Follow along on <a href="https://github.com/scott8420/tidy">GitHub</a>.</p>
+    <h2 class="sec">Get it</h2>
+<h3 class="distro">Fedora</h3>
+<pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ sqlite-devel git</code></pre>
+<h3 class="distro">Debian / Ubuntu</h3>
+<pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libsqlite3-dev git</code></pre>
+<h3 class="distro">Arch</h3>
+<pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc sqlite git</code></pre>
+<p class="note">The first configure clones the latch library beside the repo, so it needs the network once.</p>
+<h3 class="distro">Build and install</h3>
+<pre><code>git clone https://github.com/scott8420/tidy
+cd tidy
+./build.sh
+./install.sh</code></pre>
     <p class="note" style="margin-top:40px"><a href="https://github.com/scott8420/tidy">Source on GitHub</a> · License: MIT</p>
   </div>
 </main>

@@ -63,12 +63,25 @@ a { color:var(--accent); }
     <div class="eyebrow">Graphics &amp; Design</div>
     <h1>Composix</h1>
     <p class="lede">Page layout: text and image frames, threaded text, styles, PDF/X export.</p>
-    <div class="badges"><span class="badge dev">In development</span><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
+    <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
     
+    <h2 class="sec">Overview</h2>
+<div class="prose"><p>Composix is a page-layout application for GNOME: text and image frames on pages, threaded text, paragraph and character styles, and PDF/X export. It is the far end of the pipeline, where artwork painted in Krita or Klimt is placed and sent to press.</p>
+<p>It imports colour swatch books, spell-checks as you set, and keeps every choice as an undoable step.</p></div>
     
-    
-    <h2 class="sec">Status</h2>
-<p class="prose">In development. Follow along on <a href="https://github.com/scott8420/composix">GitHub</a>.</p>
+    <h2 class="sec">Get it</h2>
+<h3 class="distro">Fedora</h3>
+<pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ fontconfig-devel freetype-devel zlib-devel hunspell-devel poppler-glib-devel libtiff-devel</code></pre>
+<h3 class="distro">Debian / Ubuntu</h3>
+<pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libfontconfig-dev libfreetype-dev zlib1g-dev libhunspell-dev libpoppler-glib-dev libtiff-dev</code></pre>
+<h3 class="distro">Arch</h3>
+<pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc fontconfig freetype2 zlib hunspell poppler-glib libtiff</code></pre>
+<p class="note">Hunspell, Poppler and libtiff are optional; without them the matching feature is left out.</p>
+<h3 class="distro">Build and install</h3>
+<pre><code>git clone https://github.com/scott8420/composix
+cd composix
+./build.sh
+./install.sh</code></pre>
     <p class="note" style="margin-top:40px"><a href="https://github.com/scott8420/composix">Source on GitHub</a> · License: MIT</p>
   </div>
 </main>

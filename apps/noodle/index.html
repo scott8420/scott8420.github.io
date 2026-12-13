@@ -63,12 +63,25 @@ a { color:var(--accent); }
     <div class="eyebrow">Books &amp; Writing</div>
     <h1>Noodle</h1>
     <p class="lede">Mind-mapping canvas for writers: ideas floating around a central thought.</p>
-    <div class="badges"><span class="badge dev">In development</span><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
+    <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
     
+    <h2 class="sec">Overview</h2>
+<div class="prose"><p>Noodle is a mind-mapping canvas for GNOME, made with a writer in mind. It is freeform like a pinboard of notes rather than a forced tree: ideas sit on shells around the central thought you focus on, associations are glowing threads, and mixes of ideas land between the ideas they come from.</p>
+<p>Zoom into containers, fly along threads, and see the rest of your thinking in the distance. Maps are plain .noodle folders, and a small library lets other programs, such as Folio, read and write them.</p></div>
     
-    
-    <h2 class="sec">Status</h2>
-<p class="prose">In development. Follow along on <a href="https://github.com/scott8420/noodle">GitHub</a>.</p>
+    <h2 class="sec">Get it</h2>
+<h3 class="distro">Fedora</h3>
+<pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ libepoxy-devel glm-devel glib2-devel</code></pre>
+<h3 class="distro">Debian / Ubuntu</h3>
+<pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libepoxy-dev libglm-dev libglib2.0-dev</code></pre>
+<h3 class="distro">Arch</h3>
+<pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc libepoxy glm glib2</code></pre>
+<p class="note">Optional: ffmpeg, to make the Space fly-through video.</p>
+<h3 class="distro">Build and install</h3>
+<pre><code>git clone https://github.com/scott8420/noodle
+cd noodle
+./build.sh
+./install.sh</code></pre>
     <p class="note" style="margin-top:40px"><a href="https://github.com/scott8420/noodle">Source on GitHub</a> · License: MIT</p>
   </div>
 </main>

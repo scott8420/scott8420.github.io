@@ -63,12 +63,24 @@ a { color:var(--accent); }
     <div class="eyebrow">Graphics &amp; Design</div>
     <h1>Lookit</h1>
     <p class="lede">A quick look at PDFs and pictures: mark up, rearrange and sign PDFs.</p>
-    <div class="badges"><span class="badge dev">In development</span><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
+    <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
     
+    <h2 class="sec">Overview</h2>
+<div class="prose"><p>Lookit is a quick look at PDFs and pictures for GNOME, in the spirit of macOS Preview. Pages show paged or continuous, with zoom, fit width or window, thumbnails, find and recent files; DjVu opens too.</p>
+<p>Rotate, delete, duplicate and drag pages to rearrange them, insert pages from other files, combine or extract, and sign: draw your signature once, or import it from paper, and place it on any page. Every change can be undone, and Save writes the PDF with qpdf.</p></div>
     
-    
-    <h2 class="sec">Status</h2>
-<p class="prose">In development. Follow along on <a href="https://github.com/scott8420/lookit">GitHub</a>.</p>
+    <h2 class="sec">Get it</h2>
+<h3 class="distro">Fedora</h3>
+<pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ poppler-glib-devel qpdf-devel djvulibre-devel</code></pre>
+<h3 class="distro">Debian / Ubuntu</h3>
+<pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libpoppler-glib-dev libqpdf-dev libdjvulibre-dev</code></pre>
+<h3 class="distro">Arch</h3>
+<pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc poppler-glib qpdf djvulibre</code></pre>
+<h3 class="distro">Build and install</h3>
+<pre><code>git clone https://github.com/scott8420/lookit
+cd lookit
+./build.sh
+./install.sh</code></pre>
     <p class="note" style="margin-top:40px"><a href="https://github.com/scott8420/lookit">Source on GitHub</a> · License: MIT</p>
   </div>
 </main>

@@ -31,11 +31,11 @@
       "name": "Composix",
       "category": "graphics",
       "category_name": "Graphics & Design",
-      "status": "dev",
+      "status": "shown",
       "repo_url": "https://github.com/scott8420/composix",
       "license": "MIT",
       "synopsis": "Page layout: text and image frames, threaded text, styles, PDF/X export.",
-      "overview": null,
+      "overview": "Composix is a page-layout application for GNOME: text and image frames on pages, threaded text, paragraph and character styles, and PDF/X export. It is the far end of the pipeline, where artwork painted in Krita or Klimt is placed and sent to press.\n\nIt imports colour swatch books, spell-checks as you set, and keeps every choice as an undoable step.",
       "platforms": [
         "fedora",
         "debian",
@@ -45,7 +45,12 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "fedora": "fontconfig-devel freetype-devel zlib-devel hunspell-devel poppler-glib-devel libtiff-devel",
+        "debian": "libfontconfig-dev libfreetype-dev zlib1g-dev libhunspell-dev libpoppler-glib-dev libtiff-dev",
+        "arch": "fontconfig freetype2 zlib hunspell poppler-glib libtiff",
+        "note": "Hunspell, Poppler and libtiff are optional; without them the matching feature is left out."
+      },
       "screenshots": []
     },
     {
@@ -111,11 +116,11 @@
       "name": "Lookit",
       "category": "graphics",
       "category_name": "Graphics & Design",
-      "status": "dev",
+      "status": "shown",
       "repo_url": "https://github.com/scott8420/lookit",
       "license": "MIT",
       "synopsis": "A quick look at PDFs and pictures: mark up, rearrange and sign PDFs.",
-      "overview": null,
+      "overview": "Lookit is a quick look at PDFs and pictures for GNOME, in the spirit of macOS Preview. Pages show paged or continuous, with zoom, fit width or window, thumbnails, find and recent files; DjVu opens too.\n\nRotate, delete, duplicate and drag pages to rearrange them, insert pages from other files, combine or extract, and sign: draw your signature once, or import it from paper, and place it on any page. Every change can be undone, and Save writes the PDF with qpdf.",
       "platforms": [
         "fedora",
         "debian",
@@ -125,7 +130,11 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "fedora": "poppler-glib-devel qpdf-devel djvulibre-devel",
+        "debian": "libpoppler-glib-dev libqpdf-dev libdjvulibre-dev",
+        "arch": "poppler-glib qpdf djvulibre"
+      },
       "screenshots": []
     },
     {
@@ -179,11 +188,11 @@
       "name": "Noodle",
       "category": "books",
       "category_name": "Books & Writing",
-      "status": "dev",
+      "status": "shown",
       "repo_url": "https://github.com/scott8420/noodle",
       "license": "MIT",
       "synopsis": "Mind-mapping canvas for writers: ideas floating around a central thought.",
-      "overview": null,
+      "overview": "Noodle is a mind-mapping canvas for GNOME, made with a writer in mind. It is freeform like a pinboard of notes rather than a forced tree: ideas sit on shells around the central thought you focus on, associations are glowing threads, and mixes of ideas land between the ideas they come from.\n\nZoom into containers, fly along threads, and see the rest of your thinking in the distance. Maps are plain .noodle folders, and a small library lets other programs, such as Folio, read and write them.",
       "platforms": [
         "fedora",
         "debian",
@@ -193,7 +202,12 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "fedora": "libepoxy-devel glm-devel glib2-devel",
+        "debian": "libepoxy-dev libglm-dev libglib2.0-dev",
+        "arch": "libepoxy glm glib2",
+        "note": "Optional: ffmpeg, to make the Space fly-through video."
+      },
       "screenshots": []
     },
     {
@@ -280,11 +294,11 @@
       "name": "Kaflip",
       "category": "books",
       "category_name": "Books & Writing",
-      "status": "dev",
+      "status": "shown",
       "repo_url": "https://github.com/scott8420/kaflip",
       "license": "MIT",
       "synopsis": "EPUB reader with a library shelf, immersion mode and reading styles.",
-      "overview": null,
+      "overview": "Ka-flip is an EPUB reader for GNOME with a library shelf of covers, an immersion mode where the chrome fades away, and your own reading style: fonts, size, line height, margins and colours, with named presets and per-book overrides.\n\nIt also converts EPUBs to ODT, RTF and DOCX as a clean manuscript in named styles, with a page break per chapter, the cover and pictures, and a contents index, from the app or from the command line with kaflip-convert.",
       "platforms": [
         "fedora",
         "debian",
@@ -294,7 +308,11 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "fedora": "webkitgtk6.0-devel zlib-ng-compat-devel",
+        "debian": "libwebkitgtk-6.0-dev zlib1g-dev",
+        "arch": "webkitgtk-6.0 zlib"
+      },
       "screenshots": []
     },
     {
@@ -351,11 +369,11 @@
       "name": "Whip",
       "category": "system",
       "category_name": "System & Utilities",
-      "status": "dev",
+      "status": "shown",
       "repo_url": "https://github.com/scott8420/whip",
       "license": "MIT",
       "synopsis": "Disk utility: drives and partitions, health, mounts, bootable USB.",
-      "overview": null,
+      "overview": "Whip is a disk utility for GNOME. Every drive gets a card with its model, bus, size and a map of its partitions, coloured by filesystem, and a details panel that explains each drive and partition in plain words.\n\nIt formats USB drives to exFAT, FAT32, NTFS, ext4, Btrfs, XFS or F2FS through UDisks2, showing the drive before and after, and its USB probe lists every stick Linux has seen, even one that never became a drive, with a verdict and what to try.",
       "platforms": [
         "fedora",
         "debian",
@@ -395,11 +413,11 @@
       "name": "Tidy",
       "category": "system",
       "category_name": "System & Utilities",
-      "status": "dev",
+      "status": "shown",
       "repo_url": "https://github.com/scott8420/tidy",
       "license": "MIT",
       "synopsis": "File retention and placement, safely and undoably.",
-      "overview": null,
+      "overview": "Tidy knows how long each file in your home folder should live and where it belongs, and acts on it only with your say-so. Every file gets a retention level; the undecided wait in the Closet until you decide, and projects move whole, keeping their tree.\n\nEvery move is a previewed plan, done safely and undoably through latch, the same door Rouster uses. Tidy keeps its own catalog of what it has seen, and nothing is removed until it is archived, cataloged and on backup media.",
       "platforms": [
         "fedora",
         "debian",
@@ -409,7 +427,12 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "fedora": "sqlite-devel git",
+        "debian": "libsqlite3-dev git",
+        "arch": "sqlite git",
+        "note": "The first configure clones the latch library beside the repo, so it needs the network once."
+      },
       "screenshots": []
     },
     {
@@ -417,11 +440,11 @@
       "name": "Netscope",
       "category": "system",
       "category_name": "System & Utilities",
-      "status": "dev",
+      "status": "shown",
       "repo_url": "https://github.com/scott8420/netscope",
       "license": "MIT",
       "synopsis": "Network browser: find devices, explain failures, connect.",
-      "overview": null,
+      "overview": "NetScope is a network browser for GNOME. It finds what is on your network, shows what each device offers, explains in plain English why one cannot be reached, and connects with one click.\n\nMounted shares appear in Files like any other volume. It was born from two Apple Time Capsules that \"couldn't connect\" and turned out to need a routing workaround and an AFP client that GNOME doesn't have.",
       "platforms": [
         "fedora",
         "debian",
@@ -431,7 +454,11 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "fedora": "glib2-devel",
+        "debian": "libglib2.0-dev",
+        "arch": "glib2"
+      },
       "screenshots": []
     },
     {
@@ -493,11 +520,11 @@
       "name": "Pmgr",
       "category": "system",
       "category_name": "System & Utilities",
-      "status": "dev",
+      "status": "shown",
       "repo_url": "https://github.com/scott8420/pmgr",
       "license": "MIT",
       "synopsis": "Print manager: exact size at 100%, calibrated per printer and paper.",
-      "overview": null,
+      "overview": "pmgr is a small print manager with one job: put exactly what the layout says onto paper, at 100%, every time. Linux printing has several layers that can quietly scale a job to fit; pmgr states exact size at every one of them, then calibrates only the true mechanical error that is left, per printer and paper.\n\nIt shows what each printer can really do, prints a ruler test you can check with a steel rule, previews a PDF or image on the sheet to true proportions, and checks whether a dust jacket fits the sheet.",
       "platforms": [
         "fedora",
         "debian",
@@ -507,7 +534,11 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "fedora": "cups-devel poppler-glib-devel",
+        "debian": "libcups2-dev libpoppler-glib-dev",
+        "arch": "libcups poppler-glib"
+      },
       "screenshots": []
     },
     {
@@ -591,11 +622,11 @@
       "name": "Acorn",
       "category": "devtools",
       "category_name": "Developer Tools",
-      "status": "dev",
+      "status": "shown",
       "repo_url": "https://github.com/scott8420/acorn",
       "license": "MIT",
       "synopsis": "FileMaker-style database designer over SQLite, MariaDB and PostgreSQL.",
-      "overview": null,
+      "overview": "Acorn is a FileMaker-style database designer for GNOME: draw tables and the relationships between them, lay out forms by drag and drop, find records by filling in the form itself, and print reports and labels.\n\nUnderneath sit real SQL engines, SQLite, MariaDB / MySQL and PostgreSQL, so your data is never locked into Acorn's format. Server passwords go to the GNOME keyring, never to a file.",
       "platforms": [
         "fedora",
         "debian",
@@ -605,7 +636,12 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "fedora": "libsecret-devel sqlite-devel mariadb-connector-c-devel libpq-devel",
+        "debian": "libsecret-1-dev libsqlite3-dev libmariadb-dev libpq-dev",
+        "arch": "libsecret sqlite mariadb-libs postgresql-libs",
+        "note": "Each database engine is a plugin; an engine whose client library is not installed is simply not offered."
+      },
       "screenshots": []
     },
     {

@@ -63,12 +63,24 @@ a { color:var(--accent); }
     <div class="eyebrow">System &amp; Utilities</div>
     <h1>Pmgr</h1>
     <p class="lede">Print manager: exact size at 100%, calibrated per printer and paper.</p>
-    <div class="badges"><span class="badge dev">In development</span><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
+    <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
     
+    <h2 class="sec">Overview</h2>
+<div class="prose"><p>pmgr is a small print manager with one job: put exactly what the layout says onto paper, at 100%, every time. Linux printing has several layers that can quietly scale a job to fit; pmgr states exact size at every one of them, then calibrates only the true mechanical error that is left, per printer and paper.</p>
+<p>It shows what each printer can really do, prints a ruler test you can check with a steel rule, previews a PDF or image on the sheet to true proportions, and checks whether a dust jacket fits the sheet.</p></div>
     
-    
-    <h2 class="sec">Status</h2>
-<p class="prose">In development. Follow along on <a href="https://github.com/scott8420/pmgr">GitHub</a>.</p>
+    <h2 class="sec">Get it</h2>
+<h3 class="distro">Fedora</h3>
+<pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ cups-devel poppler-glib-devel</code></pre>
+<h3 class="distro">Debian / Ubuntu</h3>
+<pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libcups2-dev libpoppler-glib-dev</code></pre>
+<h3 class="distro">Arch</h3>
+<pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc libcups poppler-glib</code></pre>
+<h3 class="distro">Build and install</h3>
+<pre><code>git clone https://github.com/scott8420/pmgr
+cd pmgr
+./build.sh
+./install.sh</code></pre>
     <p class="note" style="margin-top:40px"><a href="https://github.com/scott8420/pmgr">Source on GitHub</a> · License: MIT</p>
   </div>
 </main>

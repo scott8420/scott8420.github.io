@@ -63,12 +63,24 @@ a { color:var(--accent); }
     <div class="eyebrow">Books &amp; Writing</div>
     <h1>Kaflip</h1>
     <p class="lede">EPUB reader with a library shelf, immersion mode and reading styles.</p>
-    <div class="badges"><span class="badge dev">In development</span><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
+    <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
     
+    <h2 class="sec">Overview</h2>
+<div class="prose"><p>Ka-flip is an EPUB reader for GNOME with a library shelf of covers, an immersion mode where the chrome fades away, and your own reading style: fonts, size, line height, margins and colours, with named presets and per-book overrides.</p>
+<p>It also converts EPUBs to ODT, RTF and DOCX as a clean manuscript in named styles, with a page break per chapter, the cover and pictures, and a contents index, from the app or from the command line with kaflip-convert.</p></div>
     
-    
-    <h2 class="sec">Status</h2>
-<p class="prose">In development. Follow along on <a href="https://github.com/scott8420/kaflip">GitHub</a>.</p>
+    <h2 class="sec">Get it</h2>
+<h3 class="distro">Fedora</h3>
+<pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ webkitgtk6.0-devel zlib-ng-compat-devel</code></pre>
+<h3 class="distro">Debian / Ubuntu</h3>
+<pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libwebkitgtk-6.0-dev zlib1g-dev</code></pre>
+<h3 class="distro">Arch</h3>
+<pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc webkitgtk-6.0 zlib</code></pre>
+<h3 class="distro">Build and install</h3>
+<pre><code>git clone https://github.com/scott8420/kaflip
+cd kaflip
+./build.sh
+./install.sh</code></pre>
     <p class="note" style="margin-top:40px"><a href="https://github.com/scott8420/kaflip">Source on GitHub</a> · License: MIT</p>
   </div>
 </main>

@@ -63,12 +63,25 @@ a { color:var(--accent); }
     <div class="eyebrow">Developer Tools</div>
     <h1>Acorn</h1>
     <p class="lede">FileMaker-style database designer over SQLite, MariaDB and PostgreSQL.</p>
-    <div class="badges"><span class="badge dev">In development</span><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
+    <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
     
+    <h2 class="sec">Overview</h2>
+<div class="prose"><p>Acorn is a FileMaker-style database designer for GNOME: draw tables and the relationships between them, lay out forms by drag and drop, find records by filling in the form itself, and print reports and labels.</p>
+<p>Underneath sit real SQL engines, SQLite, MariaDB / MySQL and PostgreSQL, so your data is never locked into Acorn&#x27;s format. Server passwords go to the GNOME keyring, never to a file.</p></div>
     
-    
-    <h2 class="sec">Status</h2>
-<p class="prose">In development. Follow along on <a href="https://github.com/scott8420/acorn">GitHub</a>.</p>
+    <h2 class="sec">Get it</h2>
+<h3 class="distro">Fedora</h3>
+<pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ libsecret-devel sqlite-devel mariadb-connector-c-devel libpq-devel</code></pre>
+<h3 class="distro">Debian / Ubuntu</h3>
+<pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libsecret-1-dev libsqlite3-dev libmariadb-dev libpq-dev</code></pre>
+<h3 class="distro">Arch</h3>
+<pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc libsecret sqlite mariadb-libs postgresql-libs</code></pre>
+<p class="note">Each database engine is a plugin; an engine whose client library is not installed is simply not offered.</p>
+<h3 class="distro">Build and install</h3>
+<pre><code>git clone https://github.com/scott8420/acorn
+cd acorn
+./build.sh
+./install.sh</code></pre>
     <p class="note" style="margin-top:40px"><a href="https://github.com/scott8420/acorn">Source on GitHub</a> · License: MIT</p>
   </div>
 </main>
