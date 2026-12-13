@@ -1,0 +1,691 @@
+{
+  "apps": [
+    {
+      "slug": "klimt",
+      "name": "Klimt",
+      "category": "graphics",
+      "category_name": "Graphics & Design",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/klimt",
+      "license": "MIT",
+      "synopsis": "Raster image editor: layers, blend modes, masks, live text, CMYK and spot print colour.",
+      "overview": "Klimt is a raster image editor for GNOME. It has layers and groups, the full set of blend modes, masks, live text layers, and non-destructive adjustments and effects.\n\nIt is built for print as well as the screen: clipping paths, CMYK, spot inks and duotones. Klimt works in pixels only. Vector drawing belongs to Curvz, and page layout to Composix.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "libadwaita-devel libpng-devel libjpeg-turbo-devel libtiff-devel libzip-devel zip",
+        "debian": "libadwaita-1-dev libpng-dev libjpeg-turbo8-dev libtiff-dev libzip-dev zip",
+        "arch": "libadwaita libpng libjpeg-turbo libtiff libzip zip"
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "composix",
+      "name": "Composix",
+      "category": "graphics",
+      "category_name": "Graphics & Design",
+      "status": "dev",
+      "repo_url": "https://github.com/scott8420/composix",
+      "license": "MIT",
+      "synopsis": "Page layout: text and image frames, threaded text, styles, PDF/X export.",
+      "overview": null,
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "granjon",
+      "name": "Granjon",
+      "category": "graphics",
+      "category_name": "Graphics & Design",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/granjon",
+      "license": "MIT",
+      "synopsis": "Font editor that teaches as it corrects; every change undoable.",
+      "overview": "Granjon is a font editor for Linux, named for Robert Granjon (1513 to 1590), punchcutter. It works on UFO 3 sources and carries the Unicode data inside the program, so names, categories and character sets are always at hand.\n\nIt teaches as it corrects. Every check says why it matters, nothing changes silently, and every change can be undone.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "libxml2-devel brotli-devel",
+        "debian": "libxml2-dev libbrotli-dev",
+        "arch": "libxml2 brotli",
+        "note": "Clipper2 is fetched by CMake on the first configure (network needed once)."
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "curvz",
+      "name": "Curvz",
+      "category": "graphics",
+      "category_name": "Graphics & Design",
+      "status": "shown",
+      "repo_url": "https://github.com/curvz/curvz",
+      "license": "MIT",
+      "synopsis": "Vector icon editor that makes clean SVG icons, including theme-aware symbolic glyphs.",
+      "overview": "Curvz is a vector icon editor for Linux. It produces clean SVG icons, including symbolic glyphs drawn in currentColor, so they follow the host theme when embedded in GTK apps.\n\nIt has pen, node, shape, spiral and text tools, boolean path operations, compound paths, blends, clip masks and warps. Swatches, styles and themes are reusable, snapping is configurable, every change can be undone, and macros record and play back repeated work.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "cairomm1.16-devel pangomm2.48-devel freetype-devel fontconfig-devel nlohmann-json-devel libpng-devel cmark-devel clipper2-devel hyphen-devel hyphen-en clang",
+        "debian": "libcairomm-1.16-dev libpangomm-2.48-dev libfreetype-dev libfontconfig1-dev nlohmann-json3-dev libpng-dev libcmark-dev libhyphen-dev hyphen-en-us clang",
+        "arch": "cairomm-1.16 pangomm-2.48 freetype2 fontconfig nlohmann-json libpng cmark hyphen hyphen-en clang",
+        "note": "Where Clipper2 or cmark is not packaged, CMake fetches and builds it on the first build.",
+        "steps": [
+          "./build.sh",
+          "sudo cmake --install build --prefix /usr/local"
+        ]
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "lookit",
+      "name": "Lookit",
+      "category": "graphics",
+      "category_name": "Graphics & Design",
+      "status": "dev",
+      "repo_url": "https://github.com/scott8420/lookit",
+      "license": "MIT",
+      "synopsis": "A quick look at PDFs and pictures: mark up, rearrange and sign PDFs.",
+      "overview": null,
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "photos",
+      "name": "Photos",
+      "category": "graphics",
+      "category_name": "Graphics & Design",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/photos",
+      "license": "MIT",
+      "synopsis": "Photo manager: folders and thumbnails, ratings, metadata, viewer and slideshow.",
+      "overview": "Photos is a photo manager for the GNOME desktop that puts your folders and their thumbnails front and centre. All photos shows every picture in your library folders, newest first, with ratings, flags and a filter bar.\n\nThe info drawer reads and edits metadata, kept in .xmp sidecars so the originals are never touched. Folders shows each folder as a card with a cover mosaic, and a full-size viewer and slideshow are one click away.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "jot",
+      "name": "Jot",
+      "category": "books",
+      "category_name": "Books & Writing",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/jot",
+      "license": "MIT",
+      "synopsis": "A scribble pad that files itself: markdown notes in a tree, with GTD task views.",
+      "overview": "Jot is a scribble pad that files itself. Open it and type; the organising comes after. Notes are plain markdown, arranged in a tree where any note can hold any other, with pictures and media inline.\n\nTasks are checkbox lines inside your notes, gathered into GTD-style views. Links between notes survive a rename or a move, and a capture line (or `jot --capture` from a terminal) files a thought without leaving what you were reading.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "note": "Optional, for the desktop calendar projection: evolution-data-server-devel (Fedora) or libecal2.0-dev libedataserver1.2-dev (Debian/Ubuntu)."
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "noodle",
+      "name": "Noodle",
+      "category": "books",
+      "category_name": "Books & Writing",
+      "status": "dev",
+      "repo_url": "https://github.com/scott8420/noodle",
+      "license": "MIT",
+      "synopsis": "Mind-mapping canvas for writers: ideas floating around a central thought.",
+      "overview": null,
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "optik",
+      "name": "Optik",
+      "category": "books",
+      "category_name": "Books & Writing",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/optik",
+      "license": "MIT",
+      "synopsis": "OCR workbench for scanned books: Tesseract reads, you proof, it exports to ODT.",
+      "overview": "Optik is an OCR workbench for scanned books. Tesseract proposes the areas of each page and their text; you adjust what is wrong and proof what is uncertain, with the page always in view beside the text.\n\nIt splits two-page spreads, straightens and cleans pages before reading, keeps italics and drop caps, spell-checks in the book's own languages, and exports the finished book to ODT for LibreOffice Writer.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "tesseract-devel leptonica-devel libzip-devel hunspell-devel",
+        "debian": "libtesseract-dev libleptonica-dev libzip-dev libhunspell-dev",
+        "arch": "tesseract leptonica libzip hunspell",
+        "note": "Plus a Tesseract language pack, e.g. tesseract-langpack-eng (Fedora), tesseract-ocr-eng (Debian), tesseract-data-eng (Arch)."
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "quire",
+      "name": "Quire",
+      "category": "books",
+      "category_name": "Books & Writing",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/quire",
+      "license": "MIT",
+      "synopsis": "Imposition and press-run control for hand bookbinding.",
+      "overview": "Quire takes a finished PDF and gets it onto paper as foldable, sewable signatures. It imposes the text block with creep compensation, plans signature sizes so blank pages land at the back, and shows you the imposed sheet before you print a ream.\n\nIt remembers each printer's duplex registration in a profile, exports every signature as its own PDF, and runs the job one signature at a time, so a paper jam costs one gathering and not the whole book.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "poppler-glib-devel",
+        "debian": "libpoppler-glib-dev",
+        "arch": "poppler-glib"
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "scanit",
+      "name": "Scanit",
+      "category": "books",
+      "category_name": "Books & Writing",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/scanit",
+      "license": "MIT",
+      "synopsis": "Book scanning on an AirScan (eSCL) flatbed, page after page, with no vendor driver.",
+      "overview": "Scanit drives a network AirScan (eSCL) flatbed, such as the Epson ET-8550, with no vendor driver. It finds the scanner on the network, reads what it can do, and scans to PNG, TIFF or JPEG.\n\nIt is built for whole books. A preview finds the book on the glass and suggests the crop, continuous scanning counts down while you turn the page, files are numbered without ever overwriting, and every choice can be undone.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "libsoup3-devel avahi-devel",
+        "debian": "libsoup-3.0-dev libavahi-client-dev",
+        "arch": "libsoup3 avahi"
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "kaflip",
+      "name": "Kaflip",
+      "category": "books",
+      "category_name": "Books & Writing",
+      "status": "dev",
+      "repo_url": "https://github.com/scott8420/kaflip",
+      "license": "MIT",
+      "synopsis": "EPUB reader with a library shelf, immersion mode and reading styles.",
+      "overview": null,
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "folio",
+      "name": "Folio",
+      "category": "books",
+      "category_name": "Books & Writing",
+      "status": "shown",
+      "repo_url": "https://github.com/folio-writer/folio",
+      "license": "MIT",
+      "synopsis": "Writing studio for novelists and screenwriters: binder, inspector, snapshots, compile to PDF.",
+      "overview": "Folio is a focused writing studio for novelists, screenwriters and storytellers of every kind. A binder organises the manuscript into folders, scenes, characters, places and references, and an inspector holds each document's notes, with snapshots you can compare side by side.\n\nThe editor has screenplay support, smart quotes and dashes, live spell checking and a distraction-free focus mode. When the draft is done, the compile pipeline exports it to PDF and other formats, with optional automatic hyphenation.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "enchant2-devel librsvg2-devel freetype-devel zlib-devel",
+        "debian": "libenchant-2-dev librsvg2-dev libfreetype-dev zlib1g-dev",
+        "arch": "enchant librsvg freetype2 zlib",
+        "note": "Optional automatic hyphenation: hyphen-devel hyphen-en (Fedora), libhyphen-dev hyphen-en-us (Debian/Ubuntu)."
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "trails",
+      "name": "Trails",
+      "category": "system",
+      "category_name": "System & Utilities",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/trails",
+      "license": "MIT",
+      "synopsis": "Graphical system monitor with btop's depth and a trail recorder.",
+      "overview": "Trails is a system monitor for GNOME with btop's depth and a modern, colourful face. It has tabs for CPU, memory, processes, disks, network, GPU, sensors and power, and services, and you can act on processes and services directly.\n\nThe record button lays down a trail of what the system was doing, so you can follow it back later and see what happened.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "whip",
+      "name": "Whip",
+      "category": "system",
+      "category_name": "System & Utilities",
+      "status": "dev",
+      "repo_url": "https://github.com/scott8420/whip",
+      "license": "MIT",
+      "synopsis": "Disk utility: drives and partitions, health, mounts, bootable USB.",
+      "overview": null,
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "rouster",
+      "name": "Rouster",
+      "category": "system",
+      "category_name": "System & Utilities",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/rouster",
+      "license": "MIT",
+      "synopsis": "Home-folder cleanup: caches, duplicates and build output, without ever losing anything.",
+      "overview": "Rouster mops up a Linux home folder: caches, thumbnails, old logs, duplicates, build output and system clutter. One Smart Scan gives one summary, with the safe items already ticked.\n\nSafety comes first. Nothing is hard-deleted, every action is recorded and can be undone, a btrfs snapshot is taken before cleanup, and the app runs unprivileged.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "tidy",
+      "name": "Tidy",
+      "category": "system",
+      "category_name": "System & Utilities",
+      "status": "dev",
+      "repo_url": "https://github.com/scott8420/tidy",
+      "license": "MIT",
+      "synopsis": "File retention and placement, safely and undoably.",
+      "overview": null,
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "netscope",
+      "name": "Netscope",
+      "category": "system",
+      "category_name": "System & Utilities",
+      "status": "dev",
+      "repo_url": "https://github.com/scott8420/netscope",
+      "license": "MIT",
+      "synopsis": "Network browser: find devices, explain failures, connect.",
+      "overview": null,
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "airprobe",
+      "name": "Airprobe",
+      "category": "system",
+      "category_name": "System & Utilities",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/airprobe",
+      "license": "GPL-3.0-or-later",
+      "synopsis": "AirPods battery levels on the GNOME desktop.",
+      "overview": "Airprobe brings AirPods battery levels to the Linux desktop. A small user daemon talks to the earbuds and hands the reading to BlueZ, so it shows up in GNOME Settings with no extra window.\n\nA Quick Settings tile shows each earbud separately. When other Bluetooth earbuds or a headset are connected, the tile switches to them and shows their battery when the device reports one.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "skip_common": true,
+        "fedora": "gcc-c++ cmake bluez-libs-devel spdlog-devel fmt-devel glib2-devel",
+        "debian": "build-essential cmake libbluetooth-dev libspdlog-dev libglib2.0-dev",
+        "arch": "gcc cmake bluez-libs spdlog fmt glib2",
+        "note": "No gtkmm needed. The Bluetooth socket needs the bluetooth group (log out and back in) or setcap on the binary.",
+        "steps": [
+          "./build.sh",
+          "./install.sh install"
+        ]
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "huipad",
+      "name": "Huipad",
+      "category": "system",
+      "category_name": "System & Utilities",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/huipad",
+      "license": "MIT",
+      "synopsis": "Huion KD100 keypad and dial programmer for Wayland.",
+      "overview": "Huipad programs the Huion KD100 Mini Keydial on Linux. Huion's own driver is Ubuntu and x86 only, and the kernel passes through only 9 of its keys; Huipad reads them all, and the dial, straight from the device.\n\nClick a key on the drawing of the keypad and choose a shortcut, a scroll or a command, each with its own colour. Profiles switch by themselves with the app in focus, and ready-made ones for Krita, Klimt, GIMP, Inkscape and Blender are included.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "pmgr",
+      "name": "Pmgr",
+      "category": "system",
+      "category_name": "System & Utilities",
+      "status": "dev",
+      "repo_url": "https://github.com/scott8420/pmgr",
+      "license": "MIT",
+      "synopsis": "Print manager: exact size at 100%, calibrated per printer and paper.",
+      "overview": null,
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "vidpump",
+      "name": "Vidpump",
+      "category": "system",
+      "category_name": "System & Utilities",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/vidpump",
+      "license": "MIT",
+      "synopsis": "Converts videos to H.264 and AAC so Jellyfin direct-plays them.",
+      "overview": "Vidpump turns videos into H.264 with AAC audio, so Jellyfin plays them straight in the browser instead of making the server transcode. Drop in files or whole folders and each one gets a verdict: re-encode, convert the audio only, nothing to do, or leave alone (4K and HDR).\n\nConvert works down the queue one file at a time, keeps every subtitle track, and writes the result beside the original. The queue is saved as you go, and a notification says when the batch is done.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "ffmpeg",
+        "debian": "ffmpeg",
+        "arch": "ffmpeg",
+        "note": "ffmpeg must have libx264. On Fedora, swap in RPM Fusion's: sudo dnf swap ffmpeg-free ffmpeg --allowerasing"
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "mage",
+      "name": "Mage",
+      "category": "devtools",
+      "category_name": "Developer Tools",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/mage",
+      "license": "MIT",
+      "synopsis": "GUI bash script builder that teaches Linux as it builds.",
+      "overview": "Mage is a bash script builder that teaches how Linux works while it builds. It keeps an inventory of console tools, checked against what is installed, and offers to install what is missing.\n\nPick a recipe or describe a task in plain words, and Mage writes the script and explains it piece by piece, coloured by who reads each part. Check it, run it in a sandbox, and keep what works in the Grimoire.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "libsoup3-devel libsecret-devel",
+        "debian": "libsoup-3.0-dev libsecret-1-dev",
+        "arch": "libsoup3 libsecret",
+        "note": "Installing tools from the Inventory page uses PackageKit."
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "mortimer",
+      "name": "Mortimer",
+      "category": "devtools",
+      "category_name": "Developer Tools",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/mortimer",
+      "license": "MIT",
+      "synopsis": "gtkmm 4 app designer that generates the C++ half you never edit.",
+      "overview": "Mortimer is a GTK 4 and gtkmm 4 app designer. It makes the whole app workspace, and from each window's design it generates a C++ base class you never edit. Your own class overrides the hooks you care about.\n\nRegenerating never touches your half, and a hook cannot go quietly wrong: a required hook will not compile until you write it, and a stale one will not compile once the design drops it.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "acorn",
+      "name": "Acorn",
+      "category": "devtools",
+      "category_name": "Developer Tools",
+      "status": "dev",
+      "repo_url": "https://github.com/scott8420/acorn",
+      "license": "MIT",
+      "synopsis": "FileMaker-style database designer over SQLite, MariaDB and PostgreSQL.",
+      "overview": null,
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
+      "slug": "sudoku",
+      "name": "Sudoku",
+      "category": "games",
+      "category_name": "Games",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/Sudoku",
+      "license": "MIT",
+      "synopsis": "Sudoku with a built-in strategy teacher.",
+      "overview": "A modern Sudoku for GNOME with generated puzzles in four bands, rated by the human solving techniques each puzzle actually needs rather than by its number of clues.\n\nThe Strategies drawer picks a technique and shows where it applies right now on the board, with a plain-language explanation. Pencil marks, conflict highlighting, a game clock, stats, skins and printing are all there.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "json-devel glib2-devel",
+        "debian": "nlohmann-json3-dev libglib2.0-dev",
+        "arch": "nlohmann-json glib2"
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "yatze",
+      "name": "Yatzé!",
+      "category": "games",
+      "category_name": "Games",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/yatze",
+      "license": "MIT",
+      "synopsis": "Yatzé with real dice physics and an exact strategy engine.",
+      "overview": "Yatzé! is the full dice game for one to six players, people or computer, with live hints from an exact strategy engine. The Hard computer player plays optimally.\n\nEvery roll is poured from a leather cup into a wooden tray with real tumbling physics, shadows, and the clatter of every knock. Turn the table to look from any side; a Yatzé gets a cheer.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "libepoxy-devel",
+        "debian": "libepoxy-dev",
+        "arch": "libepoxy",
+        "note": "Needs OpenGL 3.3 for the 3D table; falls back to flat dice."
+      },
+      "screenshots": []
+    },
+    {
+      "slug": "stocks",
+      "name": "Stocks",
+      "category": "finance",
+      "category_name": "Finance",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/stocks",
+      "license": "MIT",
+      "synopsis": "Colourful stock tracker: watchlist, sparklines and a big chart.",
+      "overview": "Stocks is a colourful stock tracker for GNOME. The big markets tick across the top, your watchlist sits on the left with prices, daily change and sparklines, and a big chart on the right runs from one day to five years.\n\nIt handles stocks, indices, crypto and currencies, undoes every watchlist change, and adds a Quick Settings tile with the markets at a glance.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "libsoup3-devel",
+        "debian": "libsoup-3.0-dev",
+        "arch": "libsoup3"
+      },
+      "screenshots": []
+    }
+  ]
+}
