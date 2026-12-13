@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scott Combs — Desktop Apps</title>
+<meta name="description" content="MIT-licensed gtkmm desktop applications for Linux, x86_64 and ARM64.">
+<style>
+  :root {
+    --bg: #14161a; --panel: #1c1f25; --line: #2a2e36;
+    --text: #e6e8ec; --muted: #9aa1ad; --accent: #e0a458;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 "Inter", "Cantarell", system-ui, sans-serif;
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 96px 0 56px; border-bottom: 1px solid var(--line); }
+  .eyebrow { color: var(--accent); letter-spacing: .14em; text-transform: uppercase; font-size: 13px; }
+  h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; margin: 12px 0 18px; font-weight: 700; }
+  .lede { color: var(--muted); max-width: 640px; font-size: 19px; margin: 0; }
+  .badges { margin-top: 28px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .badge { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 13px; color: var(--muted); }
+  main { padding: 56px 0 96px; }
+  h2 { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 18px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 56px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .thumb { aspect-ratio: 16/10; background: repeating-linear-gradient(45deg, #1f232a 0 12px, #23272f 12px 24px); }
+  .card .body { padding: 14px 16px 16px; }
+  .card h3 { margin: 0 0 4px; font-size: 18px; }
+  .card p { margin: 0; color: var(--muted); font-size: 14px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Scott Combs · scott8420</div>
+    <h1>Desktop apps,<br>built to be used.</h1>
+    <p class="lede">A retired software architect's collection of gtkmm applications for Linux — graphics, writing, utilities and system tools. All MIT licensed.</p>
+    <div class="badges">
+      <span class="badge">C++ · gtkmm 4</span>
+      <span class="badge">x86_64</span>
+      <span class="badge">ARM64</span>
+      <span class="badge">MIT</span>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <h2>Coming soon</h2>
+    <div class="grid">
+      <div class="card"><div class="thumb"></div><div class="body"><h3>Graphics</h3><p>Image, vector and tablet tools.</p></div></div>
+      <div class="card"><div class="thumb"></div><div class="body"><h3>Writing</h3><p>Apps for authors and editors.</p></div></div>
+      <div class="card"><div class="thumb"></div><div class="body"><h3>Utilities</h3><p>Everyday desktop helpers.</p></div></div>
+      <div class="card"><div class="thumb"></div><div class="body"><h3>System</h3><p>Hardware, scanning and dev tools.</p></div></div>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">Source on <a href="https://github.com/scott8420">GitHub</a> · MIT License</div>
+</footer>
+</body>
+</html>
