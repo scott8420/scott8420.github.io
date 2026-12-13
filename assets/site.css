@@ -107,5 +107,14 @@ pre { margin:0; background:var(--panel); border:1px solid var(--line); border-ra
 .pager a.r { text-align:right; }
 .hero-shot .ph { color:var(--muted); font-size:13px; letter-spacing:.08em; text-transform:uppercase; opacity:.7; }
 
+/* lightbox */
+.lightbox { position:fixed; inset:0; z-index:50; background:rgba(8,9,11,.92); display:flex; align-items:center; justify-content:center; padding:64px 24px 48px; }
+.lightbox[hidden] { display:none; }
+.lightbox img { max-width:100%; max-height:100%; border-radius:6px; box-shadow:0 10px 40px rgba(0,0,0,.5); cursor:default; }
+.lightbox .lb-close { position:absolute; top:12px; right:16px; width:40px; height:40px; border-radius:50%; border:1px solid #3a3f48;
+  background:#1b1e24; color:#e6e8ec; font-size:22px; line-height:1; cursor:pointer; }
+.lightbox .lb-close:hover { border-color:var(--accent); }
+.lightbox .lb-cap { position:absolute; left:0; right:0; bottom:10px; text-align:center; color:#c9ced6; font-size:14px; }
+.hero-shot a, .gallery a { cursor:zoom-in; }
 footer { margin-top:80px; border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:14px; }
 footer a { color:var(--muted); }
