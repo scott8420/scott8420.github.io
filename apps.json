@@ -291,7 +291,7 @@
     },
     {
       "slug": "kaflip",
-      "name": "Kaflip",
+      "name": "Ka-flip",
       "category": "books",
       "category_name": "Books & Writing",
       "status": "shown",
@@ -437,7 +437,7 @@
     },
     {
       "slug": "netscope",
-      "name": "Netscope",
+      "name": "NetScope",
       "category": "system",
       "category_name": "System & Utilities",
       "status": "shown",
@@ -517,7 +517,7 @@
     },
     {
       "slug": "pmgr",
-      "name": "Pmgr",
+      "name": "pmgr",
       "category": "system",
       "category_name": "System & Utilities",
       "status": "shown",
