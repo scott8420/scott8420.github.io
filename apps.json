@@ -24,7 +24,23 @@
         "debian": "libadwaita-1-dev libpng-dev libjpeg-turbo8-dev libtiff-dev libzip-dev zip",
         "arch": "libadwaita libpng libjpeg-turbo libtiff libzip zip"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "klimt-hero.jpg",
+          "alt": "Klimt editing a painting, with layer properties and the Layers panel beside the canvas",
+          "caption": null
+        },
+        {
+          "file": "klimt-02.jpg",
+          "alt": "Klimt's About window open over a painting, with the Channels panel on the right",
+          "caption": "The About window, and the Channels panel with saved selections"
+        },
+        {
+          "file": "klimt-03.jpg",
+          "alt": "Klimt's Text tool options above the canvas: font, weight, size, colour, alignment and spacing",
+          "caption": "The Text tool: font, weight, size, colour, alignment and spacing"
+        }
+      ]
     },
     {
       "slug": "composix",
@@ -51,7 +67,23 @@
         "arch": "fontconfig freetype2 zlib hunspell poppler-glib libtiff",
         "note": "Hunspell, Poppler and libtiff are optional; without them the matching feature is left out."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "composix-hero.jpg",
+          "alt": "Composix showing a 273-page book as pages and spreads, with masters and the page inspector",
+          "caption": null
+        },
+        {
+          "file": "composix-02.jpg",
+          "alt": "Composix editing a two-page spread of set text, with the styles list and a runt line flagged",
+          "caption": "Editing a spread: threaded text on the baseline grid, styles, and a runt flagged as you set"
+        },
+        {
+          "file": "composix-03.jpg",
+          "alt": "Composix's About window over the pages view",
+          "caption": "The About window"
+        }
+      ]
     },
     {
       "slug": "granjon",
@@ -78,7 +110,23 @@
         "arch": "libxml2 brotli",
         "note": "Clipper2 is fetched by CMake on the first configure (network needed once)."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "granjon-hero.jpg",
+          "alt": "Granjon's glyph overview of TeX Gyre Termes, grouped by Unicode block, with the font's names and vertical metrics beside it",
+          "caption": null
+        },
+        {
+          "file": "granjon-02.jpg",
+          "alt": "Granjon's glyph editor with the outline of a capital G, its points and handles, metric lines and the glyph's metrics and transform panel",
+          "caption": "The glyph editor: outlines, metric lines, side bearings and transforms"
+        },
+        {
+          "file": "granjon-03.jpg",
+          "alt": "Granjon's About window over the glyph overview",
+          "caption": "The About window"
+        }
+      ]
     },
     {
       "slug": "curvz",
@@ -135,7 +183,28 @@
         "debian": "libpoppler-glib-dev libqpdf-dev libdjvulibre-dev",
         "arch": "poppler-glib qpdf djvulibre"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "lookit-hero.jpg",
+          "alt": "Lookit showing an EPUB as a two-page spread, with page thumbnails down the side",
+          "caption": null
+        },
+        {
+          "file": "lookit-02.jpg",
+          "alt": "Lookit's home screen with an Open button and a grid of recent PDFs, pictures and EPUBs",
+          "caption": "Home: open a file or pick up a recent one"
+        },
+        {
+          "file": "lookit-03.jpg",
+          "alt": "Lookit viewing a book cover picture, with rotate, flip, crop and save tools above it",
+          "caption": "Pictures: rotate, flip, crop and save"
+        },
+        {
+          "file": "lookit-04.jpg",
+          "alt": "Lookit's About window over a two-page spread",
+          "caption": "The About window"
+        }
+      ]
     },
     {
       "slug": "photos",
@@ -157,7 +226,13 @@
         "aarch64"
       ],
       "build": {},
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "photos-hero.jpg",
+          "alt": "Photos' full-size viewer showing a painting, with zoom, edit and slideshow controls",
+          "caption": null
+        }
+      ]
     },
     {
       "slug": "jot",
@@ -181,7 +256,13 @@
       "build": {
         "note": "Optional, for the desktop calendar projection: evolution-data-server-devel (Fedora) or libecal2.0-dev libedataserver1.2-dev (Debian/Ubuntu)."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "jot-hero.jpg",
+          "alt": "Jot editing a markdown note, with the note tree on the left and the note's project, todo and tag settings on the right",
+          "caption": null
+        }
+      ]
     },
     {
       "slug": "noodle",
