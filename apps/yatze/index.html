@@ -4,89 +4,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
 <title>Yatzé!: Yatzé with real dice physics and an exact strategy engine</title>
 <meta name="description" content="Yatzé with real dice physics and an exact strategy engine.">
 <link rel="canonical" href="https://scott8420.github.io/apps/yatze/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Scott Combs: desktop apps for Linux">
 <meta property="og:title" content="Yatzé!: Yatzé with real dice physics and an exact strategy engine">
 <meta property="og:description" content="Yatzé with real dice physics and an exact strategy engine.">
 <meta property="og:url" content="https://scott8420.github.io/apps/yatze/">
-<style>
-:root { --bg:#14161a; --panel:#1c1f25; --line:#2a2e36; --text:#e6e8ec; --muted:#9aa1ad; --accent:#e0a458; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 "Inter","Cantarell",system-ui,sans-serif; }
-.wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
-header.top { padding:20px 0; border-bottom:1px solid var(--line); font-size:15px; }
-header.top a { color:var(--muted); text-decoration:none; }
-header.hero { padding:96px 0 56px; border-bottom:1px solid var(--line); }
-.eyebrow { color:var(--accent); letter-spacing:.14em; text-transform:uppercase; font-size:13px; }
-h1 { font-size:clamp(36px,6vw,64px); line-height:1.05; margin:12px 0 18px; font-weight:700; }
-.lede { color:var(--muted); max-width:640px; font-size:19px; margin:0; }
-.badges { margin-top:20px; display:flex; gap:8px; flex-wrap:wrap; }
-.badge { border:1px solid var(--line); border-radius:999px; padding:3px 11px; font-size:13px; color:var(--muted); }
-.badge.dev { border-color:var(--accent); color:var(--accent); }
-main { padding:56px 0 96px; }
-section.cat { margin-bottom:56px; }
-h2 { font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:0 0 6px; }
-.blurb { color:var(--muted); margin:0 0 18px; font-size:15px; }
-.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:16px; }
-.card { display:block; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; color:inherit; text-decoration:none; }
-a.card:hover { border-color:var(--accent); }
-.thumb { aspect-ratio:16/10; background:repeating-linear-gradient(45deg,#1f232a 0 12px,#23272f 12px 24px); }
-.thumb img { width:100%; height:100%; object-fit:cover; display:block; }
-.card .body { padding:14px 16px 16px; }
-.card h3 { margin:0 0 4px; font-size:18px; }
-.card p { margin:0; color:var(--muted); font-size:14px; }
-.card .badges { margin-top:10px; }
-.detail h1 { font-size:clamp(32px,5vw,52px); }
-.hero-shot { margin:32px 0; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
-.hero-shot img { width:100%; display:block; }
-.gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
-.gallery figure { margin:0; }
-.gallery img { width:100%; border:1px solid var(--line); border-radius:8px; display:block; }
-figcaption { color:var(--muted); font-size:14px; margin-top:6px; }
-.prose { max-width:720px; }
-h2.sec { margin-top:48px; }
-pre { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px 16px; overflow-x:auto; font-size:14px; }
-code { font-family:"JetBrains Mono","Source Code Pro",monospace; font-size:.92em; }
-h3.distro { font-size:15px; margin:20px 0 6px; }
-.note { color:var(--muted); font-size:15px; }
-footer { border-top:1px solid var(--line); padding:28px 0; color:var(--muted); font-size:14px; }
-a { color:var(--accent); }
-</style>
+<link rel="stylesheet" href="../../assets/site.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Yatzé!", "description": "Yatzé with real dice physics and an exact strategy engine.", "operatingSystem": "Linux", "applicationCategory": "Games", "url": "https://scott8420.github.io/apps/yatze/", "codeRepository": "https://github.com/scott8420/yatze", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a href="../../">← All apps</a> · <a href="../../#games">Games</a></div></header>
-<main class="detail">
-  <div class="wrap">
-    <div class="eyebrow">Games</div>
+<header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics">Graphics &amp; Design</a><a href="../../#books">Books &amp; Writing</a><a href="../../#system">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games" aria-current="true">Games</a><a href="../../#finance">Finance</a></nav></div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">All apps</a> / <a href="../../#games">Games</a></div>
+  <div class="app-head">
     <h1>Yatzé!</h1>
     <p class="lede">Yatzé with real dice physics and an exact strategy engine.</p>
-    <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">Fedora</span><span class="badge">Debian / Ubuntu</span><span class="badge">Arch</span><span class="badge">MIT</span></div>
-    
-    <h2 class="sec">Overview</h2>
-<div class="prose"><p>Yatzé! is the full dice game for one to six players, people or computer, with live hints from an exact strategy engine. The Hard computer player plays optimally.</p>
+    <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
+    <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/yatze">Source on GitHub</a></div>
+  </div>
+  
+  <div class="cols">
+    <div class="prose"><h2 class="sec">Overview</h2><p>Yatzé! is the full dice game for one to six players, people or computer, with live hints from an exact strategy engine. The Hard computer player plays optimally.</p>
 <p>Every roll is poured from a leather cup into a wooden tray with real tumbling physics, shadows, and the clatter of every knock. Turn the table to look from any side; a Yatzé gets a cheer.</p></div>
-    
-    <h2 class="sec">Get it</h2>
-<h3 class="distro">Fedora</h3>
-<pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ libepoxy-devel</code></pre>
-<h3 class="distro">Debian / Ubuntu</h3>
-<pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libepoxy-dev</code></pre>
-<h3 class="distro">Arch</h3>
-<pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc libepoxy</code></pre>
-<p class="note">Needs OpenGL 3.3 for the 3D table; falls back to flat dice.</p>
-<h3 class="distro">Build and install</h3>
-<pre><code>git clone https://github.com/scott8420/yatze
+    <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#games">Games</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/yatze">scott8420/yatze</a></dd></div></dl></aside>
+  </div>
+  
+  <h2 class="sec" id="get">Get it</h2>
+<div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ libepoxy-devel</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libepoxy-dev</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc libepoxy</code></pre></div></div></div><p class="note">Needs OpenGL 3.3 for the 3D table; falls back to flat dice.</p></div>
+<div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/yatze
 cd yatze
 ./build.sh
-./install.sh</code></pre>
-    <p class="note" style="margin-top:40px"><a href="https://github.com/scott8420/yatze">Source on GitHub</a> · License: MIT</p>
-  </div>
+./install.sh</code></pre></div></div>
+  <nav class="pager" aria-label="More in Games"><a href="../sudoku/">← Previous<br><strong>Sudoku</strong></a><span></span></nav>
 </main>
 <footer>
-  <div class="wrap">Source on <a href="https://github.com/scott8420">GitHub</a> · Each app's license is on its page</div>
+  <div class="wrap">Scott Combs · <a href="https://github.com/scott8420">github.com/scott8420</a> · Every app is open source; its license is on its page.</div>
 </footer>
+<script src="../../assets/site.js" defer></script>
 </body>
 </html>
