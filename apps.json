@@ -374,7 +374,28 @@
         "debian": "libpoppler-glib-dev",
         "arch": "poppler-glib"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "quire-hero.jpg",
+          "alt": "Quire's imposed sheet view: one side of a signature sheet with two pages of The Return of Tarzan placed either side of the fold, and the list of signatures",
+          "caption": null
+        },
+        {
+          "file": "quire-02.jpg",
+          "alt": "Quire's Book step: the manuscript, binding, signature plan, trim and collating marks",
+          "caption": "Book: extent, binding, signature plan and trim"
+        },
+        {
+          "file": "quire-03.jpg",
+          "alt": "Quire's Calibrate the printer step: measured scale and centring for the front and back of the sheet",
+          "caption": "Calibrate the printer once, keep it in a profile"
+        },
+        {
+          "file": "quire-04.jpg",
+          "alt": "Quire's Preflight step: page size, fit, creep, fold, back side, scale and centring all checked",
+          "caption": "Preflight: what Quire noticed before you print"
+        }
+      ]
     },
     {
       "slug": "scanit",

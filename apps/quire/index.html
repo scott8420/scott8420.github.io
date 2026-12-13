@@ -13,8 +13,9 @@
 <meta property="og:title" content="Quire: Imposition and press-run control for hand bookbinding">
 <meta property="og:description" content="Imposition and press-run control for hand bookbinding.">
 <meta property="og:url" content="https://scott8420.github.io/apps/quire/">
+<meta property="og:image" content="https://scott8420.github.io/apps/quire/quire-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Quire", "description": "Imposition and press-run control for hand bookbinding.", "operatingSystem": "Linux", "applicationCategory": "Books & Writing", "url": "https://scott8420.github.io/apps/quire/", "codeRepository": "https://github.com/scott8420/quire", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Quire", "description": "Imposition and press-run control for hand bookbinding.", "operatingSystem": "Linux", "applicationCategory": "Books & Writing", "url": "https://scott8420.github.io/apps/quire/", "codeRepository": "https://github.com/scott8420/quire", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/quire/quire-hero.jpg"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics">Graphics &amp; Design</a><a href="../../#books" aria-current="true">Books &amp; Writing</a><a href="../../#system">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance">Finance</a></nav></div></header>
@@ -26,13 +27,14 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/quire">Source on GitHub</a></div>
   </div>
-  
+  <div class="hero-shot"><a href="quire-hero.jpg"><img src="quire-hero.jpg" alt="Quire&#x27;s imposed sheet view: one side of a signature sheet with two pages of The Return of Tarzan placed either side of the fold, and the list of signatures"></a></div>
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Quire takes a finished PDF and gets it onto paper as foldable, sewable signatures. It imposes the text block with creep compensation, plans signature sizes so blank pages land at the back, and shows you the imposed sheet before you print a ream.</p>
 <p>It remembers each printer&#x27;s duplex registration in a profile, exports every signature as its own PDF, and runs the job one signature at a time, so a paper jam costs one gathering and not the whole book.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#books">Books &amp; Writing</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/quire">scott8420/quire</a></dd></div></dl></aside>
   </div>
-  
+  <h2 class="sec">Screenshots</h2>
+<div class="gallery"><figure><a href="quire-02.jpg"><img src="quire-02.jpg" alt="Quire&#x27;s Book step: the manuscript, binding, signature plan, trim and collating marks" loading="lazy"></a><figcaption>Book: extent, binding, signature plan and trim</figcaption></figure><figure><a href="quire-03.jpg"><img src="quire-03.jpg" alt="Quire&#x27;s Calibrate the printer step: measured scale and centring for the front and back of the sheet" loading="lazy"></a><figcaption>Calibrate the printer once, keep it in a profile</figcaption></figure><figure><a href="quire-04.jpg"><img src="quire-04.jpg" alt="Quire&#x27;s Preflight step: page size, fit, creep, fold, back side, scale and centring all checked" loading="lazy"></a><figcaption>Preflight: what Quire noticed before you print</figcaption></figure></div>
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ poppler-glib-devel</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libpoppler-glib-dev</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc poppler-glib</code></pre></div></div></div></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/quire
