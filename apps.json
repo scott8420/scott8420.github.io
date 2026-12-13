@@ -24,7 +24,23 @@
         "debian": "libadwaita-1-dev libpng-dev libjpeg-turbo8-dev libtiff-dev libzip-dev zip",
         "arch": "libadwaita libpng libjpeg-turbo libtiff libzip zip"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "klimt-hero.jpg",
+          "alt": "Klimt editing a painting, with layer properties and the Layers panel beside the canvas",
+          "caption": null
+        },
+        {
+          "file": "klimt-02.jpg",
+          "alt": "Klimt's About window open over a painting, with the Channels panel on the right",
+          "caption": "The About window, and the Channels panel with saved selections"
+        },
+        {
+          "file": "klimt-03.jpg",
+          "alt": "Klimt's Text tool options above the canvas: font, weight, size, colour, alignment and spacing",
+          "caption": "The Text tool: font, weight, size, colour, alignment and spacing"
+        }
+      ]
     },
     {
       "slug": "composix",

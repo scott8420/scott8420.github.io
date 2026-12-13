@@ -13,8 +13,9 @@
 <meta property="og:title" content="Klimt: Raster image editor: layers, blend modes, masks, live text, CMYK and spot print colour">
 <meta property="og:description" content="Raster image editor: layers, blend modes, masks, live text, CMYK and spot print colour.">
 <meta property="og:url" content="https://scott8420.github.io/apps/klimt/">
+<meta property="og:image" content="https://scott8420.github.io/apps/klimt/klimt-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Klimt", "description": "Raster image editor: layers, blend modes, masks, live text, CMYK and spot print colour.", "operatingSystem": "Linux", "applicationCategory": "Graphics & Design", "url": "https://scott8420.github.io/apps/klimt/", "codeRepository": "https://github.com/scott8420/klimt", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Klimt", "description": "Raster image editor: layers, blend modes, masks, live text, CMYK and spot print colour.", "operatingSystem": "Linux", "applicationCategory": "Graphics & Design", "url": "https://scott8420.github.io/apps/klimt/", "codeRepository": "https://github.com/scott8420/klimt", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/klimt/klimt-hero.jpg"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics" aria-current="true">Graphics &amp; Design</a><a href="../../#books">Books &amp; Writing</a><a href="../../#system">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance">Finance</a></nav></div></header>
@@ -26,13 +27,14 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/klimt">Source on GitHub</a></div>
   </div>
-  
+  <div class="hero-shot"><img src="klimt-hero.jpg" alt="Klimt editing a painting, with layer properties and the Layers panel beside the canvas"></div>
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Klimt is a raster image editor for GNOME. It has layers and groups, the full set of blend modes, masks, live text layers, and non-destructive adjustments and effects.</p>
 <p>It is built for print as well as the screen: clipping paths, CMYK, spot inks and duotones. Klimt works in pixels only. Vector drawing belongs to Curvz, and page layout to Composix.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#graphics">Graphics &amp; Design</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/klimt">scott8420/klimt</a></dd></div></dl></aside>
   </div>
-  
+  <h2 class="sec">Screenshots</h2>
+<div class="gallery"><figure><a href="klimt-02.jpg"><img src="klimt-02.jpg" alt="Klimt&#x27;s About window open over a painting, with the Channels panel on the right" loading="lazy"></a><figcaption>The About window, and the Channels panel with saved selections</figcaption></figure><figure><a href="klimt-03.jpg"><img src="klimt-03.jpg" alt="Klimt&#x27;s Text tool options above the canvas: font, weight, size, colour, alignment and spacing" loading="lazy"></a><figcaption>The Text tool: font, weight, size, colour, alignment and spacing</figcaption></figure></div>
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ libadwaita-devel libpng-devel libjpeg-turbo-devel libtiff-devel libzip-devel zip</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libadwaita-1-dev libpng-dev libjpeg-turbo8-dev libtiff-dev libzip-dev zip</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc libadwaita libpng libjpeg-turbo libtiff libzip zip</code></pre></div></div></div></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/klimt
