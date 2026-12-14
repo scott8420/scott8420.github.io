@@ -304,6 +304,28 @@
       ]
     },
     {
+      "slug": "mannequin",
+      "name": "Mannequin",
+      "category": "graphics",
+      "category_name": "Graphics & Design",
+      "status": "dev",
+      "repo_url": "https://github.com/scott8420/mannequin",
+      "license": "MIT",
+      "synopsis": "3D posing mannequin and storyboard aid for artists: catch the scene before it fades.",
+      "overview": "Mannequin is a 3D posing mannequin and storyboard aid for artists and draftsmen. Think of the wooden mannequin on your desk, with a movable camera, a real lens for foreshortening, and storyboard shot presets: build a figure, pose it, put the camera where you would stand, light it, and catch the scene before it fades.\n\nIt is in early development. The first build shows the generated skeleton; posing, the body, camera presets, lights and export are on the way.\n\nPlanned for 1.0:\n\n- **Bodies generated in code** from height and \"heads tall\", in realistic or comic-hero proportions, with sliders for age, build and limb length, and presets from child to elderly\n- **Posing** with joint limits, rotation rings, and drag-a-hand or drag-a-foot, with mirror, undo and pose presets\n- **Storyboard camera**: 18 to 200 mm lenses, shot sizes from close-up to long shot, and angles such as low, high, worm's-eye, bird's-eye, Dutch and profile\n- **Lights**, up to four, with classic presets and a cast shadow\n- **Looks**: shaded, ink outline and cel\n- **PNG export** at any size, with a transparent background option\n\nEverything draws in real time. Mannequin is a drawing aid, not a renderer.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {},
+      "screenshots": []
+    },
+    {
       "slug": "jot",
       "name": "Jot",
       "category": "books",
