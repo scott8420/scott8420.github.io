@@ -680,7 +680,53 @@
         "aarch64"
       ],
       "build": {},
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "rouster-hero.jpg",
+          "alt": "Rouster's Smart Scan: the home folder sorted into regenerable, trash, state, settings, app data, protected and your files, with the biggest caches and build folders listed",
+          "caption": "Smart Scan: what fills your home, and what can safely go"
+        },
+        {
+          "file": "rouster-02.jpg",
+          "alt": "Rouster's Sweep: thumbnails and app caches ticked for the Trash, with slow-to-rebuild ones left unticked",
+          "caption": "Sweep: one step to the Trash, and Undo brings it all back"
+        },
+        {
+          "file": "rouster-03.jpg",
+          "alt": "Rouster's System page: package cache, system journal and SSD trim, each run as root after one password",
+          "caption": "System: the root jobs, clearly marked"
+        },
+        {
+          "file": "rouster-04.jpg",
+          "alt": "Rouster's Duplicates: identical folders found and set to share one set of blocks, every path kept",
+          "caption": "Duplicates: share blocks, keep every path"
+        },
+        {
+          "file": "rouster-05.jpg",
+          "alt": "Rouster's Dev projects: each project with its zips, build output and source sizes, ready or not ready to clean",
+          "caption": "Dev projects: clean build output, keep .git, docs and scripts"
+        },
+        {
+          "file": "rouster-06.jpg",
+          "alt": "Rouster's Preflight: filesystem, snapshot, backup and free-space checks that must pass before any cleanup",
+          "caption": "Preflight: four checks before anything moves"
+        },
+        {
+          "file": "rouster-07.jpg",
+          "alt": "Rouster's Profile backup: dotfiles, GNOME settings, autostart entries and user services gathered into one folder",
+          "caption": "Profile backup: the files that make a desktop yours"
+        },
+        {
+          "file": "rouster-08.jpg",
+          "alt": "Rouster's Activity: everything Rouster and Tidy have moved, shared or trashed, newest first, each one undoable",
+          "caption": "Activity: every step listed, every step undoable"
+        },
+        {
+          "file": "rouster-09.jpg",
+          "alt": "Rouster's About window: mops up your Linux home folder, MIT licensed",
+          "caption": "About Rouster"
+        }
+      ]
     },
     {
       "slug": "tidy",
