@@ -1198,7 +1198,18 @@
         ],
         "note": "Installs to ~/.local with a launcher in the GNOME overview; `./install.sh --system` for /usr/local. `./uninstall.sh` removes it."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "slate-hero.jpg",
+          "alt": "Slate's pool table mid-match: the aim line and its bank off the cushions, the spin dial, power and the shot readout",
+          "caption": "Aim, spin and power, with the path drawn for you"
+        },
+        {
+          "file": "slate-02.jpg",
+          "alt": "Slate's About window: eight-ball pool on exact, deterministic physics, MIT licensed",
+          "caption": "About Slate"
+        }
+      ]
     },
     {
       "slug": "stocks",
