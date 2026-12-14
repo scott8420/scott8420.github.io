@@ -707,7 +707,28 @@
         "arch": "sqlite git",
         "note": "The first configure clones the latch library beside the repo, so it needs the network once."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "tidy-hero.jpg",
+          "alt": "Tidy's Organize page: six steps in order, from Basics to the Closet, with one clear thing to do now",
+          "caption": "Organize: six steps, one thing to do now"
+        },
+        {
+          "file": "tidy-02.jpg",
+          "alt": "Tidy's Types page: the Home design plus project types for art, code, design, ebooks, photos and writing, each with a drift check",
+          "caption": "Types: a design for your home and each kind of project"
+        },
+        {
+          "file": "tidy-03.jpg",
+          "alt": "Tidy's Settings: aging rules for the Closet, project rescans, due dates, a junk list and backup media",
+          "caption": "Settings: how long files live and where backups go"
+        },
+        {
+          "file": "tidy-04.jpg",
+          "alt": "Tidy's About window: proposes, never decides; every move can be undone. MIT licensed",
+          "caption": "About Tidy"
+        }
+      ]
     },
     {
       "slug": "netscope",
