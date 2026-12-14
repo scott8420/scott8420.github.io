@@ -754,7 +754,18 @@
         "debian": "libglib2.0-dev",
         "arch": "glib2"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "netscope-hero.jpg",
+          "alt": "NetScope's Devices page: every device on the network with its services, and a detail panel with addresses, nickname and actions",
+          "caption": "Devices: what is on your network, and what it offers"
+        },
+        {
+          "file": "netscope-02.jpg",
+          "alt": "NetScope's About window over a file server's details and its SMB share",
+          "caption": "About NetScope"
+        }
+      ]
     },
     {
       "slug": "airprobe",
