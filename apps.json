@@ -632,7 +632,33 @@
         "aarch64"
       ],
       "build": {},
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "whip-hero.jpg",
+          "alt": "Whip's Usage page: a treemap of /home where every folder is a rectangle sized by the space it takes, coloured by kind of file",
+          "caption": "Usage: see what fills a filesystem"
+        },
+        {
+          "file": "whip-02.jpg",
+          "alt": "Whip's Drives page: each drive as a bar of its partitions, with a guide to reading the map",
+          "caption": "Drives: every disk and partition as a map"
+        },
+        {
+          "file": "whip-03.jpg",
+          "alt": "Whip's Health page: SMART readings in plain words: hours on, life used, spare blocks, data written, temperature and errors",
+          "caption": "Health: what each drive says about its own wear"
+        },
+        {
+          "file": "whip-04.jpg",
+          "alt": "Whip's Write an ISO page: choose an image, check its SHA-256, pick the stick and write it, then Whip reads it back",
+          "caption": "Write an ISO: check it, write it, verify it"
+        },
+        {
+          "file": "whip-05.jpg",
+          "alt": "Whip's Start-up page: each /etc/fstab line explained in plain words, with changes held until you save",
+          "caption": "Start-up: fstab in plain words, with undo"
+        }
+      ]
     },
     {
       "slug": "rouster",

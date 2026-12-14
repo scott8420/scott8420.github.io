@@ -13,8 +13,9 @@
 <meta property="og:title" content="Whip: Disk utility: drives and partitions, health, mounts, bootable USB">
 <meta property="og:description" content="Disk utility: drives and partitions, health, mounts, bootable USB.">
 <meta property="og:url" content="https://scott8420.github.io/apps/whip/">
+<meta property="og:image" content="https://scott8420.github.io/apps/whip/whip-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Whip", "description": "Disk utility: drives and partitions, health, mounts, bootable USB.", "operatingSystem": "Linux", "applicationCategory": "System & Utilities", "url": "https://scott8420.github.io/apps/whip/", "codeRepository": "https://github.com/scott8420/whip", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Whip", "description": "Disk utility: drives and partitions, health, mounts, bootable USB.", "operatingSystem": "Linux", "applicationCategory": "System & Utilities", "url": "https://scott8420.github.io/apps/whip/", "codeRepository": "https://github.com/scott8420/whip", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/whip/whip-hero.jpg"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics">Graphics &amp; Design</a><a href="../../#books">Books &amp; Writing</a><a href="../../#system" aria-current="true">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance">Finance</a></nav></div></header>
@@ -26,13 +27,14 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/whip">Source on GitHub</a></div>
   </div>
-  
+  <div class="hero-shot"><a href="whip-hero.jpg"><img src="whip-hero.jpg" alt="Whip&#x27;s Usage page: a treemap of /home where every folder is a rectangle sized by the space it takes, coloured by kind of file"></a></div>
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Whip is a disk utility for GNOME. Every drive gets a card with its model, bus, size and a map of its partitions, coloured by filesystem, and a details panel that explains each drive and partition in plain words.</p>
 <p>It formats USB drives to exFAT, FAT32, NTFS, ext4, Btrfs, XFS or F2FS through UDisks2, showing the drive before and after, and its USB probe lists every stick Linux has seen, even one that never became a drive, with a verdict and what to try.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#system">System &amp; Utilities</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/whip">scott8420/whip</a></dd></div></dl></aside>
   </div>
-  
+  <h2 class="sec">Screenshots</h2>
+<div class="gallery"><figure><a href="whip-02.jpg"><img src="whip-02.jpg" alt="Whip&#x27;s Drives page: each drive as a bar of its partitions, with a guide to reading the map" loading="lazy"></a><figcaption>Drives: every disk and partition as a map</figcaption></figure><figure><a href="whip-03.jpg"><img src="whip-03.jpg" alt="Whip&#x27;s Health page: SMART readings in plain words: hours on, life used, spare blocks, data written, temperature and errors" loading="lazy"></a><figcaption>Health: what each drive says about its own wear</figcaption></figure><figure><a href="whip-04.jpg"><img src="whip-04.jpg" alt="Whip&#x27;s Write an ISO page: choose an image, check its SHA-256, pick the stick and write it, then Whip reads it back" loading="lazy"></a><figcaption>Write an ISO: check it, write it, verify it</figcaption></figure><figure><a href="whip-05.jpg"><img src="whip-05.jpg" alt="Whip&#x27;s Start-up page: each /etc/fstab line explained in plain words, with changes held until you save" loading="lazy"></a><figcaption>Start-up: fstab in plain words, with undo</figcaption></figure></div>
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc</code></pre></div></div></div></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/whip
