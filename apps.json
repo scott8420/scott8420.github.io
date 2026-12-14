@@ -986,7 +986,18 @@
         "aarch64"
       ],
       "build": {},
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "mortimer-hero.jpg",
+          "alt": "Mortimer's designer: the widget palette, a live preview of the window, the widget tree, every property of the selected widget, and the C++ hooks it needs",
+          "caption": "Design the window; Mortimer writes the gtkmm"
+        },
+        {
+          "file": "mortimer-02.jpg",
+          "alt": "Mortimer's About window: a GTK 4 and gtkmm 4 app designer that owns the app",
+          "caption": "About Mortimer"
+        }
+      ]
     },
     {
       "slug": "acorn",

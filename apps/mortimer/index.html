@@ -13,8 +13,9 @@
 <meta property="og:title" content="Mortimer: gtkmm 4 app designer that generates the C++ half you never edit">
 <meta property="og:description" content="gtkmm 4 app designer that generates the C++ half you never edit.">
 <meta property="og:url" content="https://scott8420.github.io/apps/mortimer/">
+<meta property="og:image" content="https://scott8420.github.io/apps/mortimer/mortimer-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mortimer", "description": "gtkmm 4 app designer that generates the C++ half you never edit.", "operatingSystem": "Linux", "applicationCategory": "Developer Tools", "url": "https://scott8420.github.io/apps/mortimer/", "codeRepository": "https://github.com/scott8420/mortimer", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mortimer", "description": "gtkmm 4 app designer that generates the C++ half you never edit.", "operatingSystem": "Linux", "applicationCategory": "Developer Tools", "url": "https://scott8420.github.io/apps/mortimer/", "codeRepository": "https://github.com/scott8420/mortimer", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/mortimer/mortimer-hero.jpg"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics">Graphics &amp; Design</a><a href="../../#books">Books &amp; Writing</a><a href="../../#system">System &amp; Utilities</a><a href="../../#devtools" aria-current="true">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance">Finance</a></nav></div></header>
@@ -26,13 +27,14 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/mortimer">Source on GitHub</a></div>
   </div>
-  
+  <div class="hero-shot"><a href="mortimer-hero.jpg"><img src="mortimer-hero.jpg" alt="Mortimer&#x27;s designer: the widget palette, a live preview of the window, the widget tree, every property of the selected widget, and the C++ hooks it needs"></a></div>
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Mortimer is a GTK 4 and gtkmm 4 app designer. It makes the whole app workspace, and from each window&#x27;s design it generates a C++ base class you never edit. Your own class overrides the hooks you care about.</p>
 <p>Regenerating never touches your half, and a hook cannot go quietly wrong: a required hook will not compile until you write it, and a stale one will not compile once the design drops it.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#devtools">Developer Tools</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/mortimer">scott8420/mortimer</a></dd></div></dl></aside>
   </div>
-  
+  <h2 class="sec">Screenshots</h2>
+<div class="gallery"><figure><a href="mortimer-02.jpg"><img src="mortimer-02.jpg" alt="Mortimer&#x27;s About window: a GTK 4 and gtkmm 4 app designer that owns the app" loading="lazy"></a><figcaption>About Mortimer</figcaption></figure></div>
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc</code></pre></div></div></div></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/mortimer
