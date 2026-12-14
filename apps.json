@@ -971,6 +971,43 @@
       ]
     },
     {
+      "slug": "samson",
+      "name": "Samson",
+      "category": "system",
+      "category_name": "System & Utilities",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/samson",
+      "license": "MIT",
+      "synopsis": "Seals files, archives and disk containers with your YubiKey.",
+      "overview": "Samson is personal encryption for GNOME, opened with a YubiKey. A file or a whole folder is sealed into a single .smsn file: the YubiKey's PIV key does an ECDH P-256 key agreement, HKDF derives the file key, and the content is encrypted with AES-256-GCM through OpenSSL 3. A paper backup key can open everything too, so losing a YubiKey never means losing your data. The sealed-file format is written down and checked against fixed test vectors and an independent Python opener.\n\nContainers are LUKS2 files that mount like a disk. The kernel does the encryption, and Samson keeps the container's key sealed to your YubiKeys and the paper key inside the LUKS2 header itself, so there is no sidecar file to lose. Archives bundle folders with tar and zstd, split them into parts, verify them, and restore them with Check & Restore.\n\nThe samsond background service watches a hot folder: drop files into ~/Samson/seal and they come out sealed. A Catalog records what was sealed and where, Health checks that the seals still open, and Originals removes a plaintext original only once its seal has been proven and a second copy exists, through Samson's own Trash. There is also a Passwords page with a Brave extension that fills a login only when you click, a Keys page for your YubiKeys, Nautilus right-click Seal and Open, a GNOME Quick Settings tile, and a samson-cli for the terminal.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "openssl-devel libarchive-devel zstd cryptsetup-devel sqlite-devel libsecret-devel yubikey-manager pcsc-lite yubico-piv-tool",
+        "debian": "libssl-dev libarchive-dev zstd libcryptsetup-dev libsqlite3-dev libsecret-1-dev yubikey-manager pcscd yubico-piv-tool",
+        "arch": "openssl libarchive zstd cryptsetup sqlite libsecret yubikey-manager pcsclite yubico-piv-tool",
+        "note": "Needs a YubiKey with PIV (tools/yubikey-setup.sh puts the Samson key on it). install.sh also adds a udev rule with sudo, once. Undo with ./uninstall.sh.",
+        "steps": [
+          "./build.sh",
+          "./install.sh"
+        ]
+      },
+      "screenshots": [
+        {
+          "file": "samson-hero.jpg",
+          "alt": "Samson's About window: files, archives and containers, sealed by YubiKey",
+          "caption": "Files, archives and containers, sealed by YubiKey"
+        }
+      ]
+    },
+    {
       "slug": "mage",
       "name": "Mage",
       "category": "devtools",
