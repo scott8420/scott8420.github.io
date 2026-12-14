@@ -1076,7 +1076,18 @@
         "debian": "nlohmann-json3-dev libglib2.0-dev",
         "arch": "nlohmann-json glib2"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "sudoku-hero.jpg",
+          "alt": "Sudoku with Fill turned on: every empty square shows its pencil-mark candidates on a labelled a to i grid",
+          "caption": "Notes: candidates in every square, one press away"
+        },
+        {
+          "file": "sudoku-02.jpg",
+          "alt": "A Medium Sudoku puzzle on a clean dark board with rows and columns labelled a to i",
+          "caption": "A clean board, Easy to Hard"
+        }
+      ]
     },
     {
       "slug": "yatze",
