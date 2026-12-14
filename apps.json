@@ -933,7 +933,38 @@
         "arch": "libsoup3 libsecret",
         "note": "Installing tools from the Inventory page uses PackageKit."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "mage-hero.jpg",
+          "alt": "Mage's Inventory: every console program on the machine by category, with what it does and its common flags",
+          "caption": "Inventory: the console programs you already have"
+        },
+        {
+          "file": "mage-02.jpg",
+          "alt": "Mage's Recipes: pick a task, fill in the inputs, and Mage writes the script and explains it piece by piece",
+          "caption": "Recipes: describe a task, get a script that is explained"
+        },
+        {
+          "file": "mage-03.jpg",
+          "alt": "Mage's Script page: a bash script coloured by who reads each piece, with Check, Run in sandbox and its output",
+          "caption": "Script: colour by who reads it, run it safely in a sandbox"
+        },
+        {
+          "file": "mage-04.jpg",
+          "alt": "Mage's Tracks: short courses of lessons and scripts, like Text wrangling, that ask you for the flag before they show it",
+          "caption": "Tracks: short courses that make you try it first"
+        },
+        {
+          "file": "mage-05.jpg",
+          "alt": "Mage's Concepts: stdin, stdout and stderr explained, with a try-it example and links to related ideas",
+          "caption": "Concepts: the shell ideas behind every script"
+        },
+        {
+          "file": "mage-06.jpg",
+          "alt": "Mage's About window: a bash script builder that teaches Linux, MIT licensed",
+          "caption": "About Mage"
+        }
+      ]
     },
     {
       "slug": "mortimer",
