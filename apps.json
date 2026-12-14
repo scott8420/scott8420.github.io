@@ -1128,6 +1128,34 @@
       ]
     },
     {
+      "slug": "slate",
+      "name": "Slate",
+      "category": "games",
+      "category_name": "Games",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/slate",
+      "license": "MIT",
+      "synopsis": "Eight-ball pool on exact, deterministic physics.",
+      "overview": "Slate is a pool game for GNOME built on a physics core that solves each shot in closed form: rolling, sliding, spin, cushions and pockets, with no GTK on its link line. The same rack and the same shots always play out the same way, so a match is a seed plus a list of strokes, and a saved game replays exactly.\n\nEight-ball rules sit on top as a separate layer that reads the ordered list of events a shot produced: groups, fouls, the called pocket for the 8, ball in hand. Aim with the pointer, drag for speed, and set english on the ball face; a computer opponent plans its shots with the same solver.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "note": "No install step yet: run it from the build folder. The selftest runs at the end of every build.",
+        "steps": [
+          "./build.sh",
+          "./build/slate"
+        ]
+      },
+      "screenshots": []
+    },
+    {
       "slug": "stocks",
       "name": "Stocks",
       "category": "finance",
