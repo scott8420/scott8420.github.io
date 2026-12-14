@@ -13,8 +13,9 @@
 <meta property="og:title" content="Stocks: Colourful stock tracker: watchlist, sparklines and a big chart">
 <meta property="og:description" content="Colourful stock tracker: watchlist, sparklines and a big chart.">
 <meta property="og:url" content="https://scott8420.github.io/apps/stocks/">
+<meta property="og:image" content="https://scott8420.github.io/apps/stocks/stocks-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Stocks", "description": "Colourful stock tracker: watchlist, sparklines and a big chart.", "operatingSystem": "Linux", "applicationCategory": "Finance", "url": "https://scott8420.github.io/apps/stocks/", "codeRepository": "https://github.com/scott8420/stocks", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Stocks", "description": "Colourful stock tracker: watchlist, sparklines and a big chart.", "operatingSystem": "Linux", "applicationCategory": "Finance", "url": "https://scott8420.github.io/apps/stocks/", "codeRepository": "https://github.com/scott8420/stocks", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/stocks/stocks-hero.jpg"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics">Graphics &amp; Design</a><a href="../../#books">Books &amp; Writing</a><a href="../../#system">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance" aria-current="true">Finance</a></nav></div></header>
@@ -26,13 +27,14 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/stocks">Source on GitHub</a></div>
   </div>
-  
+  <div class="hero-shot"><a href="stocks-hero.jpg"><img src="stocks-hero.jpg" alt="Stocks: a watchlist with sparklines down the side, a ticker of the big markets across the top, and a one-day Nasdaq chart with its key numbers"></a></div>
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Stocks is a colourful stock tracker for GNOME. The big markets tick across the top, your watchlist sits on the left with prices, daily change and sparklines, and a big chart on the right runs from one day to five years.</p>
 <p>It handles stocks, indices, crypto and currencies, undoes every watchlist change, and adds a Quick Settings tile with the markets at a glance.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#finance">Finance</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/stocks">scott8420/stocks</a></dd></div></dl></aside>
   </div>
-  
+  <h2 class="sec">Screenshots</h2>
+<div class="gallery"><figure><a href="stocks-02.jpg"><img src="stocks-02.jpg" alt="Stocks&#x27; About window: a colourful stock tracker for GNOME, MIT licensed" loading="lazy"></a><figcaption>About Stocks</figcaption></figure></div>
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ libsoup3-devel</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libsoup-3.0-dev</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc libsoup3</code></pre></div></div></div></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/stocks

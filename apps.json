@@ -1151,7 +1151,18 @@
         "debian": "libsoup-3.0-dev",
         "arch": "libsoup3"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "stocks-hero.jpg",
+          "alt": "Stocks: a watchlist with sparklines down the side, a ticker of the big markets across the top, and a one-day Nasdaq chart with its key numbers",
+          "caption": "A watchlist to glance at, a chart to read"
+        },
+        {
+          "file": "stocks-02.jpg",
+          "alt": "Stocks' About window: a colourful stock tracker for GNOME, MIT licensed",
+          "caption": "About Stocks"
+        }
+      ]
     }
   ]
 }
