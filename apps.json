@@ -137,7 +137,7 @@
       "repo_url": "https://github.com/curvz/curvz",
       "license": "MIT",
       "synopsis": "Vector icon editor that makes clean SVG icons, including theme-aware symbolic glyphs.",
-      "overview": "Curvz is a vector icon editor for Linux. It produces clean SVG icons, including symbolic glyphs drawn in currentColor, so they follow the host theme when embedded in GTK apps.\n\nIt has pen, node, shape, spiral and text tools, boolean path operations, compound paths, blends, clip masks and warps. Swatches, styles and themes are reusable, snapping is configurable, every change can be undone, and macros record and play back repeated work.",
+      "overview": "Curvz is a native GTK4 vector editor built for designing icons on Linux. Its defaults, tools and exports all assume you are drawing icons, often the same icon at several sizes, and its SVG output uses `currentColor` by default, so symbolic glyphs follow whatever theme renders them.\n\nWork is organised in **projects**: a `.curvz` project holds a whole family of icon documents that share one set of colour swatches, named styles and themes. Templates start new documents at icon sizes from 16 to 256, and Import as Icon rescales any SVG to a common size. Everything is plain SVG plus a small JSON sidecar, so your work is never locked in.\n\nThe drawing tools:\n\n- Pen, Node, Rectangle, Ellipse, Line, Polygon and star, Spiral, Text and Text on Path\n- Node editing with smooth, symmetric, cusp and corner nodes\n- A Corner tool for rounding, chamfering and inverse-rounding chosen corners\n- Eyedropper, Zoom, Measure and reference points\n\nShapes and paths:\n\n- Boolean Union, Subtract and Intersect, backed by Clipper2\n- Compound paths, clip masks, blends and step-and-repeat\n- **Warp**: wrap any object in a live top-and-bottom envelope and reshape it by dragging, with the original kept intact inside\n- Align and distribute, groups, layers, and drop shadows\n\nThe workspace has rulers, guides, grids, margins and snapping you can toggle with a hotkey, plus Preview and Outline views. A Content pane holds layers, a shared library, swatches, styles, themes and the project's documents.\n\nExport writes SVG or PNG (with DPI), or a whole **freedesktop icon theme**, the hicolor-style folder that GTK apps load icons from. Every change can be undone. Recorded **macros** replay a sequence of operations on new artwork, and a built-in Scripter drives every control by name from a small script language. A full illustrated manual is in the app (F1).",
       "platforms": [
         "fedora",
         "debian",
@@ -151,10 +151,10 @@
         "fedora": "cairomm1.16-devel pangomm2.48-devel freetype-devel fontconfig-devel nlohmann-json-devel libpng-devel cmark-devel clipper2-devel hyphen-devel hyphen-en clang",
         "debian": "libcairomm-1.16-dev libpangomm-2.48-dev libfreetype-dev libfontconfig1-dev nlohmann-json3-dev libpng-dev libcmark-dev libhyphen-dev hyphen-en-us clang",
         "arch": "cairomm-1.16 pangomm-2.48 freetype2 fontconfig nlohmann-json libpng cmark hyphen hyphen-en clang",
-        "note": "Where Clipper2 or cmark is not packaged, CMake fetches and builds it on the first build.",
+        "note": "Where Clipper2 or cmark is not packaged, CMake fetches and builds it on the first build. install.sh installs per-user into ~/.local (launcher, .curvz file type, icon); sudo ./install.sh --prefix /usr/local installs system-wide; ./uninstall.sh removes it.",
         "steps": [
           "./build.sh",
-          "sudo cmake --install build --prefix /usr/local"
+          "./install.sh"
         ]
       },
       "screenshots": [
