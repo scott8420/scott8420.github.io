@@ -13,8 +13,9 @@
 <meta property="og:title" content="Vidpump: Converts videos to H.264 and AAC so Jellyfin direct-plays them">
 <meta property="og:description" content="Converts videos to H.264 and AAC so Jellyfin direct-plays them.">
 <meta property="og:url" content="https://scott8420.github.io/apps/vidpump/">
+<meta property="og:image" content="https://scott8420.github.io/apps/vidpump/vidpump-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Vidpump", "description": "Converts videos to H.264 and AAC so Jellyfin direct-plays them.", "operatingSystem": "Linux", "applicationCategory": "System & Utilities", "url": "https://scott8420.github.io/apps/vidpump/", "codeRepository": "https://github.com/scott8420/vidpump", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Vidpump", "description": "Converts videos to H.264 and AAC so Jellyfin direct-plays them.", "operatingSystem": "Linux", "applicationCategory": "System & Utilities", "url": "https://scott8420.github.io/apps/vidpump/", "codeRepository": "https://github.com/scott8420/vidpump", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/vidpump/vidpump-hero.jpg"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics">Graphics &amp; Design</a><a href="../../#books">Books &amp; Writing</a><a href="../../#system" aria-current="true">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance">Finance</a></nav></div></header>
@@ -26,13 +27,14 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/scott8420/vidpump">Source on GitHub</a></div>
   </div>
-  
+  <div class="hero-shot"><a href="vidpump-hero.jpg"><img src="vidpump-hero.jpg" alt="Vidpump&#x27;s Convert page: drop videos or a folder, or press Add; they come out H.264 and AAC, ready to direct-play"></a></div>
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Vidpump turns videos into H.264 with AAC audio, so Jellyfin plays them straight in the browser instead of making the server transcode. Drop in files or whole folders and each one gets a verdict: re-encode, convert the audio only, nothing to do, or leave alone (4K and HDR).</p>
 <p>Convert works down the queue one file at a time, keeps every subtitle track, and writes the result beside the original. The queue is saved as you go, and a notification says when the batch is done.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#system">System &amp; Utilities</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/scott8420/vidpump">scott8420/vidpump</a></dd></div></dl></aside>
   </div>
-  
+  <h2 class="sec">Screenshots</h2>
+<div class="gallery"><figure><a href="vidpump-02.jpg"><img src="vidpump-02.jpg" alt="Vidpump&#x27;s Settings: quality, encoder speed, where finished files go and which subtitles to keep" loading="lazy"></a><figcaption>Settings: quality, speed, output and subtitles</figcaption></figure></div>
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ ffmpeg</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ ffmpeg</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc ffmpeg</code></pre></div></div></div><p class="note">ffmpeg must have libx264. On Fedora, swap in RPM Fusion&#x27;s: sudo dnf swap ffmpeg-free ffmpeg --allowerasing</p></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/vidpump

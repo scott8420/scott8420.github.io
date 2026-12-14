@@ -895,7 +895,18 @@
         "arch": "ffmpeg",
         "note": "ffmpeg must have libx264. On Fedora, swap in RPM Fusion's: sudo dnf swap ffmpeg-free ffmpeg --allowerasing"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "vidpump-hero.jpg",
+          "alt": "Vidpump's Convert page: drop videos or a folder, or press Add; they come out H.264 and AAC, ready to direct-play",
+          "caption": "Convert: drop videos in, direct-play files out"
+        },
+        {
+          "file": "vidpump-02.jpg",
+          "alt": "Vidpump's Settings: quality, encoder speed, where finished files go and which subtitles to keep",
+          "caption": "Settings: quality, speed, output and subtitles"
+        }
+      ]
     },
     {
       "slug": "mage",
