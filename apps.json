@@ -275,7 +275,23 @@
         "arch": "libepoxy ninja",
         "note": "Optional: ffmpeg, to export flights as video."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "benoit-hero.jpg",
+          "alt": "Benoit exploring a Julia set: purple and orange spirals in the Ember palette",
+          "caption": null
+        },
+        {
+          "file": "benoit-02.jpg",
+          "alt": "The edge of the Mandelbrot set, with a live preview of the Julia set under the pointer in the corner",
+          "caption": "Hover the Mandelbrot set to preview its Julia sets"
+        },
+        {
+          "file": "benoit-03.jpg",
+          "alt": "Benoit's About window over the Mandelbrot set",
+          "caption": "The About window"
+        }
+      ]
     },
     {
       "slug": "jot",
