@@ -13,8 +13,9 @@
 <meta property="og:title" content="Curvz: Vector icon editor that makes clean SVG icons, including theme-aware symbolic glyphs">
 <meta property="og:description" content="Vector icon editor that makes clean SVG icons, including theme-aware symbolic glyphs.">
 <meta property="og:url" content="https://scott8420.github.io/apps/curvz/">
+<meta property="og:image" content="https://scott8420.github.io/apps/curvz/curvz-hero.jpg">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Curvz", "description": "Vector icon editor that makes clean SVG icons, including theme-aware symbolic glyphs.", "operatingSystem": "Linux", "applicationCategory": "Graphics & Design", "url": "https://scott8420.github.io/apps/curvz/", "codeRepository": "https://github.com/curvz/curvz", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Curvz", "description": "Vector icon editor that makes clean SVG icons, including theme-aware symbolic glyphs.", "operatingSystem": "Linux", "applicationCategory": "Graphics & Design", "url": "https://scott8420.github.io/apps/curvz/", "codeRepository": "https://github.com/curvz/curvz", "processorRequirements": "x86_64, aarch64", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://spdx.org/licenses/MIT.html", "screenshot": "https://scott8420.github.io/apps/curvz/curvz-hero.jpg"}</script>
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="home" href="../../">Scott Combs</a><nav aria-label="Categories"><a href="../../#graphics" aria-current="true">Graphics &amp; Design</a><a href="../../#books">Books &amp; Writing</a><a href="../../#system">System &amp; Utilities</a><a href="../../#devtools">Developer Tools</a><a href="../../#games">Games</a><a href="../../#finance">Finance</a></nav></div></header>
@@ -26,13 +27,14 @@
     <div class="badges"><span class="badge">x86_64</span><span class="badge">ARM64</span><span class="badge">MIT</span></div>
     <div class="actions"><a class="btn primary" href="#get">Get it</a><a class="btn" href="https://github.com/curvz/curvz">Source on GitHub</a></div>
   </div>
-  
+  <div class="hero-shot"><a href="curvz-hero.jpg"><img src="curvz-hero.jpg" alt="Curvz in Preview mode: the Curvz welcome logo on the canvas, with tools down the left, warp settings and the documents library on the right"></a></div>
   <div class="cols">
     <div class="prose"><h2 class="sec">Overview</h2><p>Curvz is a vector icon editor for Linux. It produces clean SVG icons, including symbolic glyphs drawn in currentColor, so they follow the host theme when embedded in GTK apps.</p>
 <p>It has pen, node, shape, spiral and text tools, boolean path operations, compound paths, blends, clip masks and warps. Swatches, styles and themes are reusable, snapping is configurable, every change can be undone, and macros record and play back repeated work.</p></div>
     <aside class="facts-box"><dl><div><dt>Category</dt><dd><a href="../../#graphics">Graphics &amp; Design</a></dd></div><div><dt>Runs on</dt><dd>x86_64 · ARM64</dd></div><div><dt>Builds on</dt><dd>Fedora, Debian / Ubuntu, Arch</dd></div><div><dt>Toolkit</dt><dd>gtkmm 4</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>Source</dt><dd><a href="https://github.com/curvz/curvz">curvz/curvz</a></dd></div></dl></aside>
   </div>
-  
+  <h2 class="sec">Screenshots</h2>
+<div class="gallery"><figure><a href="curvz-02.jpg"><img src="curvz-02.jpg" alt="Curvz in Outline mode with the Node tool: the same logo as paths, with its nodes and handles ready to edit" loading="lazy"></a><figcaption>Outline view: every node and handle, ready to edit</figcaption></figure></div>
   <h2 class="sec" id="get">Get it</h2>
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ cairomm1.16-devel pangomm2.48-devel freetype-devel fontconfig-devel nlohmann-json-devel libpng-devel cmark-devel clipper2-devel hyphen-devel hyphen-en clang</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libcairomm-1.16-dev libpangomm-2.48-dev libfreetype-dev libfontconfig1-dev nlohmann-json3-dev libpng-dev libcmark-dev libhyphen-dev hyphen-en-us clang</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc cairomm-1.16 pangomm-2.48 freetype2 fontconfig nlohmann-json libpng cmark hyphen hyphen-en clang</code></pre></div></div></div><p class="note">Where Clipper2 or cmark is not packaged, CMake fetches and builds it on the first build.</p></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/curvz/curvz

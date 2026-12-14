@@ -157,7 +157,18 @@
           "sudo cmake --install build --prefix /usr/local"
         ]
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "curvz-hero.jpg",
+          "alt": "Curvz in Preview mode: the Curvz welcome logo on the canvas, with tools down the left, warp settings and the documents library on the right",
+          "caption": "A professional SVG icon editor for Linux"
+        },
+        {
+          "file": "curvz-02.jpg",
+          "alt": "Curvz in Outline mode with the Node tool: the same logo as paths, with its nodes and handles ready to edit",
+          "caption": "Outline view: every node and handle, ready to edit"
+        }
+      ]
     },
     {
       "slug": "lookit",
