@@ -506,7 +506,33 @@
         "arch": "enchant librsvg freetype2 zlib",
         "note": "Optional automatic hyphenation: hyphen-devel hyphen-en (Fedora), libhyphen-dev hyphen-en-us (Debian/Ubuntu)."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "folio-hero.jpg",
+          "alt": "Folio's main window: the binder of folders and scenes, the editor with a ruler, and the Project panel with publication details and goals",
+          "caption": "Binder, editor and project panel in one window"
+        },
+        {
+          "file": "folio-02.jpg",
+          "alt": "Folio's focus mode: one column of text over a dimmed painting backdrop",
+          "caption": "Focus mode: one column, your own backdrop"
+        },
+        {
+          "file": "folio-03.jpg",
+          "alt": "Folio's focus settings: column width, text size, typewriter mode, line numbers, backdrop dimming and panel colours",
+          "caption": "Focus settings: tune the page, the type and the backdrop"
+        },
+        {
+          "file": "folio-04.jpg",
+          "alt": "Folio's scene metadata: status, colour label, tag, thread, pacing and tension, with the Pomodoro timer open",
+          "caption": "Scene metadata and a Pomodoro timer"
+        },
+        {
+          "file": "folio-05.jpg",
+          "alt": "Folio's About window: a focused writing studio for novelists, screenwriters and storytellers, MIT licensed",
+          "caption": "About Folio"
+        }
+      ]
     },
     {
       "slug": "trails",
