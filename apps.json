@@ -1159,8 +1159,8 @@
       "status": "shown",
       "repo_url": "https://github.com/scott8420/acorn",
       "license": "MIT",
-      "synopsis": "FileMaker-style database designer over SQLite, MariaDB and PostgreSQL.",
-      "overview": "Acorn is a FileMaker-style database designer for GNOME: draw tables and the relationships between them, lay out forms by drag and drop, find records by filling in the form itself, and print reports and labels.\n\nUnderneath sit real SQL engines, SQLite, MariaDB / MySQL and PostgreSQL, so your data is never locked into Acorn's format. Everything that is about *how* you work with the data, the layouts, calculations, value lists, scripts and reports, lives in a separate solution document beside the database and can point at any engine. A new file can start empty or as a ready-made Address Book.\n\nWhat you can do:\n\n- **Design tables** and change a field's kind; Acorn tells you beforehand exactly which values won't fit, in plain words\n- **Layouts** on an 8 px grid with field boxes, related fields and portals; a field the table no longer has shows as a dashed box instead of vanishing\n- **Browse** as cards, a grid, a form or a list, and **Find** by typing into the form (contains, empty, exact, less than a date and so on)\n- **Calculations** in a small FileMaker-flavoured language, worked out as records are shown, so they work on a read-only connection too\n- **Value lists**, typed or drawn from a field, offered as drop-downs\n- **Scripts** made of steps, not code: go to layout, find, sort, new record, set field and more\n- **Preview and print** with headers and footers on every page, and no record cut across two pages\n- **Import and export** delimited text, with a preview of what will go in and a report of any refused rows\n- **Accounts**: see what each server account may do per table, in four words: read, add, change, delete\n\nEvery write can be undone, and server passwords go to the GNOME keyring, never to a file.\n\n**Under the hood (for developers).**\n\n- **One door for writes.** Every change Acorn makes to a database goes through `db::Journal::run` (`include/db/Journal.hpp`): preview, act in a transaction, record, undo. A step is stored as two pictures, before and after, rather than as an inverse.\n- **Engines as plugins.** Each engine is a separate `acorn-engine-<id>.so` built over its own C client library (libsqlite3, MariaDB Connector/C, libpq); if a library isn't installed, that engine simply isn't offered. SQL uses `?` placeholders everywhere, rewritten to `$n` for PostgreSQL, and values are always bound.\n- **A GTK-free core.** Calculations, scripts, printing, import and export live in `core/` and `db/` with no GTK, and `acorn_selftest` drives the same calls on every engine.",
+      "synopsis": "FileMaker-style database designer over SQLite, MySQL / MariaDB, PostgreSQL and DuckDB.",
+      "overview": "Acorn is a FileMaker-style database designer for GNOME: draw tables and the relationships between them, lay out forms by drag and drop, find records by filling in the form itself, and print reports and labels.\n\nUnderneath sit real SQL engines: SQLite, MySQL / MariaDB and PostgreSQL, plus DuckDB files opened read-only, with Microsoft SQL Server on the way. Your data is never locked into Acorn's format. Everything that is about *how* you work with the data, the layouts, calculations, value lists, scripts and reports, lives in a separate solution document beside the database and can point at any engine. A new database, a SQLite file or one on a server, can start empty or as a ready-made Address Book. Acorn only reads a database it didn't make; in one it made, every change can be undone.\n\nWhat you can do:\n\n- **Design tables** and change a field's kind; Acorn tells you beforehand exactly which values won't fit, in plain words\n- **Layouts** on an 8 px grid with field boxes, related fields and portals; a field the table no longer has shows as a dashed box instead of vanishing\n- **Browse** as cards, a grid, a form or a list, and **Find** by typing into the form (contains, empty, exact, less than a date and so on)\n- **Calculations** in a small FileMaker-flavoured language, worked out as records are shown, so they work on a read-only connection too\n- **Value lists**, typed or drawn from a field, offered as drop-downs\n- **Scripts** made of steps, not code: go to layout, find, sort, new record, set field and more\n- **Preview and print** with headers and footers on every page, and no record cut across two pages\n- **Import and export** delimited text, with a preview of what will go in and a report of any refused rows\n- **Accounts**: see what each server account may do per table, in four words: read, add, change, delete\n\nEvery write can be undone, and server passwords go to the GNOME keyring, never to a file.\n\n**Under the hood (for developers).**\n\n- **One door for writes.** Every change Acorn makes to a database goes through `db::Journal::run` (`include/db/Journal.hpp`): preview, act in a transaction, record, undo. A step is stored as two pictures, before and after, rather than as an inverse.\n- **Engines as plugins.** Each engine is a separate `acorn-engine-<id>.so` built over its own C client library (libsqlite3, MariaDB Connector/C, libpq and so on); if a library isn't installed, that engine simply isn't offered. SQL uses `?` placeholders everywhere, rewritten to `$n` for PostgreSQL, and values are always bound.\n- **A GTK-free core.** Calculations, scripts, printing, import and export live in `core/` and `db/` with no GTK, and `acorn_selftest` drives the same calls on every engine.",
       "platforms": [
         "fedora",
         "debian",
@@ -1179,8 +1179,8 @@
       "screenshots": [
         {
           "file": "acorn-hero.jpg",
-          "alt": "Acorn's Browse page: the sample Address Book's contacts as cards, with Grid, Form, List and Preview views, Find, Scripts and Export",
-          "caption": "Browse: your records as cards, grids, forms or lists"
+          "alt": "Acorn's Connect page: a MySQL / MariaDB server database open, the engine picker, a Recent list mixing server and SQLite databases, and the new orange acorn logo",
+          "caption": "Connect: SQLite, MySQL / MariaDB, PostgreSQL and more"
         },
         {
           "file": "acorn-02.jpg",
@@ -1189,18 +1189,28 @@
         },
         {
           "file": "acorn-03.jpg",
+          "alt": "Acorn's Browse page: the sample Address Book's addresses as cards, with Grid, Form, List and Preview views, Find, Scripts and Export",
+          "caption": "Browse: your records as cards, grids, forms or lists"
+        },
+        {
+          "file": "acorn-04.jpg",
           "alt": "Acorn's Graph page: tables as boxes with their links drawn between them, cascade rules included",
           "caption": "Graph: see and draw the links between tables"
         },
         {
-          "file": "acorn-04.jpg",
-          "alt": "Acorn's Layouts page: a Contact Card layout being designed, with fields, header, footer and an inspector",
+          "file": "acorn-05.jpg",
+          "alt": "Acorn's Layouts page: the contacts form being designed, with an inspector for parts, portals and sub-summaries",
           "caption": "Layouts: design the forms and printouts you browse with"
         },
         {
-          "file": "acorn-05.jpg",
-          "alt": "Acorn's Connect page: open an SQLite database read-only, or one Acorn made, where every change can be undone",
-          "caption": "Connect: read-only unless Acorn made it"
+          "file": "acorn-06.jpg",
+          "alt": "Acorn's Accounts page: what each server account may do per table, in four words: read, add, change, delete",
+          "caption": "Accounts: who may read, add, change or delete"
+        },
+        {
+          "file": "acorn-07.jpg",
+          "alt": "Acorn's About window: databases you design by drawing them, MIT licensed",
+          "caption": "About Acorn"
         }
       ]
     },
