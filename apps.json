@@ -825,7 +825,18 @@
         "aarch64"
       ],
       "build": {},
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "huipad-hero.jpg",
+          "alt": "Huipad's System profile: the dial and all 18 keys of the Huion KD100 drawn as they sit, with the selected key's shortcut, name and colour",
+          "caption": "System profile: every key and the dial, everywhere"
+        },
+        {
+          "file": "huipad-02.jpg",
+          "alt": "Huipad's Krita profile: keys that take over in Krita, with dimmed keys falling back to the System profile",
+          "caption": "App profiles take over when that app has focus"
+        }
+      ]
     },
     {
       "slug": "pmgr",
