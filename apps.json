@@ -862,7 +862,13 @@
         "debian": "libcups2-dev libpoppler-glib-dev",
         "arch": "libcups poppler-glib"
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "pmgr-hero.jpg",
+          "alt": "pmgr's Printers page: the queue, its scaling and resolution in plain words, a ruler test and calibration",
+          "caption": "Printers: what the queue really does, and a ruler to prove it"
+        }
+      ]
     },
     {
       "slug": "vidpump",
