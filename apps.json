@@ -251,6 +251,33 @@
       ]
     },
     {
+      "slug": "benoit",
+      "name": "Benoit",
+      "category": "graphics",
+      "category_name": "Graphics & Design",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/benoit",
+      "license": "MIT",
+      "synopsis": "Fractal workshop: explore the Mandelbrot set live, fractalize your photos, and fly through fractal landscapes.",
+      "overview": "Benoit is a fractal workshop for GNOME, named for Benoit Mandelbrot. Explore the Mandelbrot and Julia sets live, then bring in a photo (a tree, a landscape, a portrait) and turn it into a fractal, or grow a whole fractal landscape and fly through it.\n\nThe explorer draws Mandelbrot, Julia, Burning Ship, Tricorn, Multibrot³ and Newton fractals live on the GPU, and switches to double precision on the CPU once you zoom deeper than the GPU can show, down to about 10¹² ×. Drag to pan, scroll to zoom, hover the Mandelbrot set to preview its Julia sets and right-click to open one. Edit the palette, and undo any move.\n\nFour ways to fractalize a photo:\n\n- **Orbit trap**: the photo is woven, shrunk and twisted into every spiral and bulb of the set\n- **IFS collage**: Barnsley's fern, a tree, Sierpinski, or your own collage of copies laid over the photo by hand or fitted to its subject automatically, drawn with the chaos game in the photo's colours\n- **Fractal decode**: the photo rewritten as self-similar rules and rebuilt from plain grey; zoom in past its pixels and the rules invent new detail\n- **Blend and mask**: paint where the fractal shows through, so a face keeps its likeness while the rest dissolves\n\n**Landscapes.** Fractal terrain, rolling hills, ridged mountains or alien mesas, seen from a camera you walk and fly, with sun, shadows, haze, water and snow. Open a photo and its skyline shapes the mountains and its light colours the world. Rain wears gullies and gathers into rivers, lakes and waterfalls, clouds drift and shade the land, and you can stand a traveller, a walker or the photo's own person in the scene.\n\n**Fly and export.** Space flies the camera on a random tour of the set's edge, or along keyframes you set. Export renders the view at any size to PNG, TIFF or JPEG, and flights become 16:9 H.264 films at 720p, 1080p or 4K. A drawer called **The maths** explains each family in plain language, including why nature needs fractals.\n\n**Under the hood (for developers).**\n\n- **GPU first, CPU as the reference.** `GpuView` runs the escape-time loop in a GLArea fragment shader in single precision, since some GPUs (Apple Silicon under Asahi) have no fp64. Once a pixel gets too small for fp32 at the view's centre, the threaded CPU renderer (`core/Render`) takes over in doubles; it is also what the shader is checked against.\n- **Smooth colour without bands.** Each family reports a continuous iteration count, `n + 1 − log2(log|z|)`, with a large bailout (`include/core/Fractal.hpp`).\n- **Fractal image compression, as an art tool.** `core/Pifs` is a partitioned IFS after Jacquin (1990): each small block of the photo is matched to a larger block of the same photo, shrunk, turned and toned. Decoding converges from any start by Banach's fixed-point theorem, and because the code has no size, it can be decoded larger than the original.\n- **The collage theorem, automated.** `core/Collage` finds the subject from the border's median colour and Otsu's threshold, then covers it with shrunken copies of itself by quadtree.\n- **Seamless poster renders.** Export cuts the picture into tiles with the iteration count fixed at the full view's, so no seams appear between tiles (`include/core/Export.hpp`).\n- **Camera paths people like.** Flights follow van Wijk and Nuij's smooth zoom-and-pan path between keyframes (`include/core/Flight.hpp`). Terrain is fractional Brownian motion and ridged multifractal noise, with droplet erosion for the rivers (`include/core/Land.hpp`).",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "libepoxy-devel ninja-build",
+        "debian": "libepoxy-dev ninja-build",
+        "arch": "libepoxy ninja",
+        "note": "Optional: ffmpeg, to export flights as video."
+      },
+      "screenshots": []
+    },
+    {
       "slug": "jot",
       "name": "Jot",
       "category": "books",
