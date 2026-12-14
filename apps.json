@@ -797,7 +797,13 @@
           "./install.sh install"
         ]
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "airprobe-hero.jpg",
+          "alt": "Airprobe in GNOME Quick Settings: the AirPods toggle and its detail card with the last reading, case phase and where the pods went",
+          "caption": "AirPods status right in Quick Settings"
+        }
+      ]
     },
     {
       "slug": "huipad",
