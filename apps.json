@@ -1114,7 +1114,18 @@
         "arch": "libepoxy",
         "note": "Needs OpenGL 3.3 for the 3D table; falls back to flat dice."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "yatze-hero.jpg",
+          "alt": "Yatzé! mid-roll: five 3D dice tumbling in a wooden tray on green felt, with the scorecard for you and the computer",
+          "caption": "Real 3D dice in a wooden tray"
+        },
+        {
+          "file": "yatze-02.jpg",
+          "alt": "Yatzé! at the start of a game: round 1 of 13, the dice lined up and the Roll button ready",
+          "caption": "Thirteen rounds against the computer"
+        }
+      ]
     },
     {
       "slug": "stocks",
