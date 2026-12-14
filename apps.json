@@ -554,7 +554,63 @@
         "aarch64"
       ],
       "build": {},
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "trails-hero.jpg",
+          "alt": "Trails' Overview: CPU, memory, disks, network and processes at a glance, each with a live sparkline",
+          "caption": "Overview: the whole machine at a glance"
+        },
+        {
+          "file": "trails-02.jpg",
+          "alt": "Trails' CPU page: total load plus every performance and efficiency core with its own clock and graph",
+          "caption": "CPU: every core, performance and efficiency"
+        },
+        {
+          "file": "trails-03.jpg",
+          "alt": "Trails' Memory page: used, cached and available memory, zram swap and the top memory users",
+          "caption": "Memory: breakdown, swap and top users"
+        },
+        {
+          "file": "trails-04.jpg",
+          "alt": "Trails' Processes page: a process tree with PID, user, CPU, memory, threads and state",
+          "caption": "Processes: a tree you can stop, renice or kill"
+        },
+        {
+          "file": "trails-05.jpg",
+          "alt": "Trails' Disks page: each drive with its partitions, filesystems, space used and live read and write",
+          "caption": "Disks: drives, partitions and free space"
+        },
+        {
+          "file": "trails-06.jpg",
+          "alt": "Trails' Network page: each interface with its traffic, addresses and link speed",
+          "caption": "Network: traffic and addresses per interface"
+        },
+        {
+          "file": "trails-07.jpg",
+          "alt": "Trails' GPU page: render nodes and connected displays",
+          "caption": "GPU: render nodes and displays"
+        },
+        {
+          "file": "trails-08.jpg",
+          "alt": "Trails' Sensors and Power page: battery health and cycles, power sources and every temperature sensor",
+          "caption": "Sensors and power: battery, temperatures, power sources"
+        },
+        {
+          "file": "trails-09.jpg",
+          "alt": "Trails' Services page: systemd units with state, enablement and description, plus start, stop and restart",
+          "caption": "Services: systemd units, start and stop"
+        },
+        {
+          "file": "trails-10.jpg",
+          "alt": "Trails' recording view: a saved trail with a scrubbable CPU graph, the top processes at that moment, marks and triggers",
+          "caption": "Trails: record, then scrub back to the spike you missed"
+        },
+        {
+          "file": "trails-11.jpg",
+          "alt": "Trails' About window: a system monitor for GNOME, MIT licensed",
+          "caption": "About Trails"
+        }
+      ]
     },
     {
       "slug": "whip",
