@@ -167,6 +167,11 @@
           "file": "curvz-02.jpg",
           "alt": "Curvz in Outline mode with the Node tool: the same logo as paths, with its nodes and handles ready to edit",
           "caption": "Outline view: every node and handle, ready to edit"
+        },
+        {
+          "file": "curvz-03.jpg",
+          "alt": "Curvz's About window: a professional SVG icon editor for Linux, built on GTK4 and Cairo, released under the MIT License",
+          "caption": "About Curvz"
         }
       ]
     },
