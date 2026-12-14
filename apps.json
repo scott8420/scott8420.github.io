@@ -1024,7 +1024,33 @@
         "arch": "libsecret sqlite mariadb-libs postgresql-libs",
         "note": "Each database engine is a plugin; an engine whose client library is not installed is simply not offered."
       },
-      "screenshots": []
+      "screenshots": [
+        {
+          "file": "acorn-hero.jpg",
+          "alt": "Acorn's Browse page: the sample Address Book's contacts as cards, with Grid, Form, List and Preview views, Find, Scripts and Export",
+          "caption": "Browse: your records as cards, grids, forms or lists"
+        },
+        {
+          "file": "acorn-02.jpg",
+          "alt": "Acorn's Tables page: each table's columns and types, with calculations, value lists, scripts and indexes",
+          "caption": "Tables: columns, calculations, value lists and scripts"
+        },
+        {
+          "file": "acorn-03.jpg",
+          "alt": "Acorn's Graph page: tables as boxes with their links drawn between them, cascade rules included",
+          "caption": "Graph: see and draw the links between tables"
+        },
+        {
+          "file": "acorn-04.jpg",
+          "alt": "Acorn's Layouts page: a Contact Card layout being designed, with fields, header, footer and an inspector",
+          "caption": "Layouts: design the forms and printouts you browse with"
+        },
+        {
+          "file": "acorn-05.jpg",
+          "alt": "Acorn's Connect page: open an SQLite database read-only, or one Acorn made, where every change can be undone",
+          "caption": "Connect: read-only unless Acorn made it"
+        }
+      ]
     },
     {
       "slug": "sudoku",
