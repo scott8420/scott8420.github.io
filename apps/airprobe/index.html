@@ -50,8 +50,7 @@
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gcc-c++ cmake bluez-libs-devel spdlog-devel fmt-devel glib2-devel</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install build-essential cmake libbluetooth-dev libspdlog-dev libglib2.0-dev</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gcc cmake bluez-libs spdlog fmt glib2</code></pre></div></div></div><p class="note">No gtkmm needed. The Bluetooth socket needs the bluetooth group (log out and back in) or setcap on the binary.</p></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/airprobe
 cd airprobe
-./build.sh
-./install.sh install</code></pre></div></div>
+./install.sh install --release</code></pre></div><p class="note">This builds and installs the optimised release version. For a development build, run <code>./build.sh</code> and then <code>./install.sh install</code> instead.</p></div>
   <nav class="pager" aria-label="More in System &amp; Utilities"><a href="../netscope/">← Previous<br><strong>NetScope</strong></a><a href="../huipad/" class="r">Next →<br><strong>Huipad</strong></a></nav>
 </main>
 <footer>

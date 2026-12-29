@@ -55,8 +55,7 @@
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel cmake gcc-c++ libadwaita-devel libepoxy-devel json-devel</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev cmake g++ libadwaita-1-dev libepoxy-dev nlohmann-json3-dev</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 cmake gcc libadwaita libepoxy nlohmann-json</code></pre></div></div></div></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/mannequin
 cd mannequin
-./build.sh
-./install.sh</code></pre></div></div>
+./install.sh --release</code></pre></div><p class="note">This builds and installs the optimised release version. For a development build, run <code>./build.sh</code> and then <code>./install.sh</code> instead.</p></div>
   <nav class="pager" aria-label="More in Graphics &amp; Design"><a href="../benoit/">← Previous<br><strong>Benoit</strong></a><span></span></nav>
 </main>
 <footer>
