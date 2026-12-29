@@ -55,8 +55,7 @@
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ cairomm1.16-devel pangomm2.48-devel freetype-devel fontconfig-devel nlohmann-json-devel libpng-devel cmark-devel clipper2-devel hyphen-devel hyphen-en clang</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libcairomm-1.16-dev libpangomm-2.48-dev libfreetype-dev libfontconfig1-dev nlohmann-json3-dev libpng-dev libcmark-dev libhyphen-dev hyphen-en-us clang</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc cairomm-1.16 pangomm-2.48 freetype2 fontconfig nlohmann-json libpng cmark hyphen hyphen-en clang</code></pre></div></div></div><p class="note">Where Clipper2 or cmark is not packaged, CMake fetches and builds it on the first build. install.sh installs per-user into ~/.local (launcher, .curvz file type, icon); sudo ./install.sh --prefix /usr/local installs system-wide; ./uninstall.sh removes it.</p></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/curvz/curvz
 cd curvz
-./build.sh
-./install.sh</code></pre></div></div>
+./install.sh --release</code></pre></div><p class="note">This builds and installs the optimised release version. For a development build, run <code>./build.sh</code> and then <code>./install.sh</code> instead.</p></div>
   <nav class="pager" aria-label="More in Graphics &amp; Design"><a href="../granjon/">← Previous<br><strong>Granjon</strong></a><a href="../lookit/" class="r">Next →<br><strong>Lookit</strong></a></nav>
 </main>
 <footer>

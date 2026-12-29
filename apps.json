@@ -22,7 +22,11 @@
       "build": {
         "fedora": "libadwaita-devel libpng-devel libjpeg-turbo-devel libtiff-devel libzip-devel zip",
         "debian": "libadwaita-1-dev libpng-dev libjpeg-turbo8-dev libtiff-dev libzip-dev zip",
-        "arch": "libadwaita libpng libjpeg-turbo libtiff libzip zip"
+        "arch": "libadwaita libpng libjpeg-turbo libtiff libzip zip",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version."
       },
       "screenshots": [
         {
@@ -65,7 +69,11 @@
         "fedora": "fontconfig-devel freetype-devel zlib-devel hunspell-devel poppler-glib-devel libtiff-devel",
         "debian": "libfontconfig-dev libfreetype-dev zlib1g-dev libhunspell-dev libpoppler-glib-dev libtiff-dev",
         "arch": "fontconfig freetype2 zlib hunspell poppler-glib libtiff",
-        "note": "Hunspell, Poppler and libtiff are optional; without them the matching feature is left out."
+        "note": "Hunspell, Poppler and libtiff are optional; without them the matching feature is left out.",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -108,7 +116,11 @@
         "fedora": "libxml2-devel brotli-devel",
         "debian": "libxml2-dev libbrotli-dev",
         "arch": "libxml2 brotli",
-        "note": "Clipper2 is fetched by CMake on the first configure (network needed once)."
+        "note": "Clipper2 is fetched by CMake on the first configure (network needed once).",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version."
       },
       "screenshots": [
         {
@@ -153,9 +165,9 @@
         "arch": "cairomm-1.16 pangomm-2.48 freetype2 fontconfig nlohmann-json libpng cmark hyphen hyphen-en clang",
         "note": "Where Clipper2 or cmark is not packaged, CMake fetches and builds it on the first build. install.sh installs per-user into ~/.local (launcher, .curvz file type, icon); sudo ./install.sh --prefix /usr/local installs system-wide; ./uninstall.sh removes it.",
         "steps": [
-          "./build.sh",
-          "./install.sh"
-        ]
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -197,7 +209,11 @@
       "build": {
         "fedora": "poppler-glib-devel qpdf-devel djvulibre-devel",
         "debian": "libpoppler-glib-dev libqpdf-dev libdjvulibre-dev",
-        "arch": "poppler-glib qpdf djvulibre"
+        "arch": "poppler-glib qpdf djvulibre",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -241,7 +257,12 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
+      },
       "screenshots": [
         {
           "file": "photos-hero.jpg",
@@ -273,7 +294,11 @@
         "fedora": "libepoxy-devel ninja-build",
         "debian": "libepoxy-dev ninja-build",
         "arch": "libepoxy ninja",
-        "note": "Optional: ffmpeg, to export flights as video."
+        "note": "Optional: ffmpeg, to export flights as video.",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -325,7 +350,11 @@
       "build": {
         "fedora": "libadwaita-devel libepoxy-devel json-devel",
         "debian": "libadwaita-1-dev libepoxy-dev nlohmann-json3-dev",
-        "arch": "libadwaita libepoxy nlohmann-json"
+        "arch": "libadwaita libepoxy nlohmann-json",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -365,7 +394,11 @@
         "aarch64"
       ],
       "build": {
-        "note": "Optional, for the desktop calendar projection: evolution-data-server-devel (Fedora) or libecal2.0-dev libedataserver1.2-dev (Debian/Ubuntu)."
+        "note": "Optional, for the desktop calendar projection: evolution-data-server-devel (Fedora) or libecal2.0-dev libedataserver1.2-dev (Debian/Ubuntu).",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version."
       },
       "screenshots": [
         {
@@ -398,7 +431,11 @@
         "fedora": "libepoxy-devel glm-devel glib2-devel",
         "debian": "libepoxy-dev libglm-dev libglib2.0-dev",
         "arch": "libepoxy glm glib2",
-        "note": "Optional: ffmpeg, to make the Space fly-through video."
+        "note": "Optional: ffmpeg, to make the Space fly-through video.",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -446,7 +483,11 @@
         "fedora": "tesseract-devel leptonica-devel libzip-devel hunspell-devel",
         "debian": "libtesseract-dev libleptonica-dev libzip-dev libhunspell-dev",
         "arch": "tesseract leptonica libzip hunspell",
-        "note": "Plus a Tesseract language pack, e.g. tesseract-langpack-eng (Fedora), tesseract-ocr-eng (Debian), tesseract-data-eng (Arch)."
+        "note": "Plus a Tesseract language pack, e.g. tesseract-langpack-eng (Fedora), tesseract-ocr-eng (Debian), tesseract-data-eng (Arch).",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version."
       },
       "screenshots": [
         {
@@ -483,7 +524,11 @@
       "build": {
         "fedora": "poppler-glib-devel",
         "debian": "libpoppler-glib-dev",
-        "arch": "poppler-glib"
+        "arch": "poppler-glib",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -530,7 +575,11 @@
       "build": {
         "fedora": "libsoup3-devel avahi-devel",
         "debian": "libsoup-3.0-dev libavahi-client-dev",
-        "arch": "libsoup3 avahi"
+        "arch": "libsoup3 avahi",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version."
       },
       "screenshots": [
         {
@@ -567,7 +616,11 @@
       "build": {
         "fedora": "webkitgtk6.0-devel zlib-ng-compat-devel",
         "debian": "libwebkitgtk-6.0-dev zlib1g-dev",
-        "arch": "webkitgtk-6.0 zlib"
+        "arch": "webkitgtk-6.0 zlib",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -615,7 +668,11 @@
         "fedora": "enchant2-devel librsvg2-devel freetype-devel zlib-devel",
         "debian": "libenchant-2-dev librsvg2-dev libfreetype-dev zlib1g-dev",
         "arch": "enchant librsvg freetype2 zlib",
-        "note": "Optional automatic hyphenation: hyphen-devel hyphen-en (Fedora), libhyphen-dev hyphen-en-us (Debian/Ubuntu)."
+        "note": "Optional automatic hyphenation: hyphen-devel hyphen-en (Fedora), libhyphen-dev hyphen-en-us (Debian/Ubuntu).",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version."
       },
       "screenshots": [
         {
@@ -664,7 +721,12 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
+      },
       "screenshots": [
         {
           "file": "trails-hero.jpg",
@@ -742,7 +804,12 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
+      },
       "screenshots": [
         {
           "file": "whip-hero.jpg",
@@ -790,7 +857,12 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
+      },
       "screenshots": [
         {
           "file": "rouster-hero.jpg",
@@ -862,7 +934,11 @@
         "fedora": "sqlite-devel git",
         "debian": "libsqlite3-dev git",
         "arch": "sqlite git",
-        "note": "The first configure clones the latch library beside the repo, so it needs the network once."
+        "note": "The first configure clones the latch library beside the repo, so it needs the network once.",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -909,7 +985,11 @@
       "build": {
         "fedora": "glib2-devel",
         "debian": "libglib2.0-dev",
-        "arch": "glib2"
+        "arch": "glib2",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -950,9 +1030,9 @@
         "arch": "gcc cmake bluez-libs spdlog fmt glib2",
         "note": "No gtkmm needed. The Bluetooth socket needs the bluetooth group (log out and back in) or setcap on the binary.",
         "steps": [
-          "./build.sh",
-          "./install.sh install"
-        ]
+          "./install.sh install --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh install` instead."
       },
       "screenshots": [
         {
@@ -981,7 +1061,12 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
+      },
       "screenshots": [
         {
           "file": "huipad-hero.jpg",
@@ -1017,7 +1102,11 @@
       "build": {
         "fedora": "cups-devel poppler-glib-devel",
         "debian": "libcups2-dev libpoppler-glib-dev",
-        "arch": "libcups poppler-glib"
+        "arch": "libcups poppler-glib",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -1050,7 +1139,11 @@
         "fedora": "ffmpeg",
         "debian": "ffmpeg",
         "arch": "ffmpeg",
-        "note": "ffmpeg must have libx264. On Fedora, swap in RPM Fusion's: sudo dnf swap ffmpeg-free ffmpeg --allowerasing"
+        "note": "ffmpeg must have libx264. On Fedora, swap in RPM Fusion's: sudo dnf swap ffmpeg-free ffmpeg --allowerasing",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -1090,9 +1183,9 @@
         "arch": "openssl libarchive zstd cryptsetup sqlite libsecret yubikey-manager pcsclite yubico-piv-tool",
         "note": "Needs a YubiKey with PIV (tools/yubikey-setup.sh puts the Samson key on it). install.sh also adds a udev rule with sudo, once. Undo with ./uninstall.sh.",
         "steps": [
-          "./build.sh",
-          "./install.sh"
-        ]
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -1125,7 +1218,11 @@
         "fedora": "libsoup3-devel libsecret-devel",
         "debian": "libsoup-3.0-dev libsecret-1-dev",
         "arch": "libsoup3 libsecret",
-        "note": "Installing tools from the Inventory page uses PackageKit."
+        "note": "Installing tools from the Inventory page uses PackageKit.",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -1189,7 +1286,12 @@
         "x86_64",
         "aarch64"
       ],
-      "build": {},
+      "build": {
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
+      },
       "screenshots": [
         {
           "file": "mortimer-hero.jpg",
@@ -1226,7 +1328,11 @@
         "fedora": "libsecret-devel sqlite-devel mariadb-connector-c-devel libpq-devel",
         "debian": "libsecret-1-dev libsqlite3-dev libmariadb-dev libpq-dev",
         "arch": "libsecret sqlite mariadb-libs postgresql-libs",
-        "note": "Each database engine is a plugin; an engine whose client library is not installed is simply not offered."
+        "note": "Each database engine is a plugin; an engine whose client library is not installed is simply not offered.",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -1289,7 +1395,11 @@
         "fedora": "gtksourceview5-devel webkitgtk6.0-devel vte291-gtk4-devel md4c-devel",
         "debian": "libgtksourceview-5-dev libwebkitgtk-6.0-dev libvte-2.91-gtk4-dev libmd4c-dev",
         "arch": "gtksourceview5 webkitgtk-6.0 vte4 md4c",
-        "note": "Language help, formatting and debugging use each language's own tools (clangd, gopls, gdb and so on). All are optional; ./build.sh --deps lists the ones you don't have."
+        "note": "Language help, formatting and debugging use each language's own tools (clangd, gopls, gdb and so on). All are optional; ./build.sh --deps lists the ones you don't have.",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -1366,7 +1476,11 @@
       "build": {
         "fedora": "json-devel glib2-devel",
         "debian": "nlohmann-json3-dev libglib2.0-dev",
-        "arch": "nlohmann-json glib2"
+        "arch": "nlohmann-json glib2",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version."
       },
       "screenshots": [
         {
@@ -1404,7 +1518,11 @@
         "fedora": "libepoxy-devel",
         "debian": "libepoxy-dev",
         "arch": "libepoxy",
-        "note": "Needs OpenGL 3.3 for the 3D table; falls back to flat dice."
+        "note": "Needs OpenGL 3.3 for the 3D table; falls back to flat dice.",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version."
       },
       "screenshots": [
         {
@@ -1440,9 +1558,10 @@
       ],
       "build": {
         "steps": [
-          "./install.sh"
+          "./install.sh --release"
         ],
-        "note": "Installs to ~/.local with a launcher in the GNOME overview; `./install.sh --system` for /usr/local. `./uninstall.sh` removes it."
+        "note": "Installs to ~/.local with a launcher in the GNOME overview; `./install.sh --system` for /usr/local. `./uninstall.sh` removes it.",
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -1479,7 +1598,11 @@
       "build": {
         "fedora": "libsoup3-devel",
         "debian": "libsoup-3.0-dev",
-        "arch": "libsoup3"
+        "arch": "libsoup3",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {
@@ -1517,7 +1640,11 @@
         "fedora": "sqlite-devel libsoup3-devel libsecret-devel glib2-devel",
         "debian": "libsqlite3-dev libsoup-3.0-dev libsecret-1-dev",
         "arch": "sqlite libsoup3 libsecret",
-        "note": "Needs your own Anthropic API key, which is paid for by use. The pictures here show made-up stories."
+        "note": "Needs your own Anthropic API key, which is paid for by use. The pictures here show made-up stories.",
+        "steps": [
+          "./install.sh --release"
+        ],
+        "steps_note": "This builds and installs the optimised release version. For a development build, run `./build.sh` and then `./install.sh` instead."
       },
       "screenshots": [
         {

@@ -59,8 +59,7 @@
 <div class="step"><h3>1. Install what it needs</h3><div data-tabs><div class="distro" data-distro="fedora" data-label="Fedora"><h3>Fedora</h3><div><pre><code>sudo dnf install gtkmm4.0-devel spdlog-devel cmake gcc-c++ gtksourceview5-devel webkitgtk6.0-devel vte291-gtk4-devel md4c-devel</code></pre></div></div><div class="distro" data-distro="debian" data-label="Debian / Ubuntu"><h3>Debian / Ubuntu</h3><div><pre><code>sudo apt install libgtkmm-4.0-dev libspdlog-dev cmake g++ libgtksourceview-5-dev libwebkitgtk-6.0-dev libvte-2.91-gtk4-dev libmd4c-dev</code></pre></div></div><div class="distro" data-distro="arch" data-label="Arch"><h3>Arch</h3><div><pre><code>sudo pacman -S gtkmm-4.0 spdlog cmake gcc gtksourceview5 webkitgtk-6.0 vte4 md4c</code></pre></div></div></div><p class="note">Language help, formatting and debugging use each language&#x27;s own tools (clangd, gopls, gdb and so on). All are optional; ./build.sh --deps lists the ones you don&#x27;t have.</p></div>
 <div class="step"><h3>2. Build and install</h3><div><pre><code>git clone https://github.com/scott8420/naomi
 cd naomi
-./build.sh
-./install.sh</code></pre></div></div>
+./install.sh --release</code></pre></div><p class="note">This builds and installs the optimised release version. For a development build, run <code>./build.sh</code> and then <code>./install.sh</code> instead.</p></div>
   <nav class="pager" aria-label="More in Developer Tools"><a href="../acorn/">← Previous<br><strong>Acorn</strong></a><span></span></nav>
 </main>
 <footer>
