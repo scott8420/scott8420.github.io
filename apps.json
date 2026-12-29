@@ -1493,6 +1493,64 @@
           "caption": "About Stocks"
         }
       ]
+    },
+    {
+      "slug": "scoops",
+      "name": "Scoops",
+      "category": "news",
+      "category_name": "News",
+      "status": "shown",
+      "repo_url": "https://github.com/scott8420/scoops",
+      "license": "MIT",
+      "synopsis": "News reader: the day's news as short, plain scoops with sources, using your own Claude API key.",
+      "overview": "Scoops is a small news reader for GNOME. Press Refresh and it searches the web and brings back the day's biggest news as short, plain scoops with their sources, without slant or hoopla.\n\nIt uses Claude, with your own Anthropic API key, kept in the GNOME keyring. The API is paid for by use, apart from any Claude subscription, and Scoops shows an estimate of what each fetch and the month have cost. It fetches only when you press Refresh, until you turn on fetching by itself.\n\nWhat you can do:\n\n- **Importance**: the ten biggest stories, biggest first; your comments and views play no part in it\n- **My interests**: the three biggest stories, then the rest in the order of what you like, shaped by thumbs, Not interested and comments\n- **Disputed facts**: where sources disagree, the card says who says what\n- **Fit with your views**: a gauge on each story shows whether it goes with or against what you have said, not whether it is true; it stays grey until you have said enough, and you can click it to correct it\n- **Opposing**: show only the stories that go against your views\n- **Tell me more**: a longer account of a story, with its own sources\n- **What I've learned**: everything taken from your comments and thumbs, to read, edit or erase\n- **Colours**: each page in one of twelve colours, or one of your own\n\nYour choices can be undone. Your comments, views and weights are kept on your machine. Claude is sent a comment only to read it, and your views only to set the gauge. The one thing the news writer is told is wording to avoid, quoted from an earlier story.\n\nThe icon is an original drawing based on [“'Livers' a young newsie”](https://www.loc.gov/resource/nclc.03541/), a photo by Lewis W. Hine in the Library of Congress.\n\n**Under the hood (for developers).**\n\n- **The news writer never sees your views.** The news, the reading of a comment and the gauge are separate requests. The code that builds the news request takes no views, interests or comments, and the gauge can only return a score and a reason, never a changed story.\n- **A link must have been found.** A source counts only if the web search returned it in the same fetch, and the card shows the search's own address, title and time. A story with no real source is dropped (`include/model/Sources.hpp`).\n- **Weights are sums, not settings.** Each comment or thumb is one record with the evidence it gave, and weights are added up from those, so erasing a record takes back exactly what it added (`include/model/Notes.hpp`).\n- **Final text in SQLite.** A database trigger refuses any change to a stored story's headline, sentences or disputes.\n- **Tried without paying.** `tests/fake_api.py` stands in for the Claude API, and `scoops_selftest` checks the GTK-free model without a display.",
+      "platforms": [
+        "fedora",
+        "debian",
+        "arch"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "build": {
+        "fedora": "sqlite-devel libsoup3-devel libsecret-devel glib2-devel",
+        "debian": "libsqlite3-dev libsoup-3.0-dev libsecret-1-dev",
+        "arch": "sqlite libsoup3 libsecret",
+        "note": "Needs your own Anthropic API key, which is paid for by use. The pictures here show made-up stories."
+      },
+      "screenshots": [
+        {
+          "file": "scoops-hero.jpg",
+          "alt": "Scoops' Importance page: made-up sample stories as cards, the first with a disputed figure, its sources, the gauge and the thumbs",
+          "caption": "Importance: short, plain stories with their sources"
+        },
+        {
+          "file": "scoops-02.jpg",
+          "alt": "Scoops' Tell me more: a sample story opened into a longer account with its own disputed figure and sources",
+          "caption": "Tell me more: a longer account, with its sources"
+        },
+        {
+          "file": "scoops-03.jpg",
+          "alt": "Scoops' My interests page: a sample story with the gauge at Strongly opposes, the reason for it, and a comment with what Scoops took it to mean",
+          "caption": "My interests: the gauge says why, and a comment shows what was learned from it"
+        },
+        {
+          "file": "scoops-04.jpg",
+          "alt": "Scoops' What I've learned page: sample subjects with their weights, each with Why and Erase buttons",
+          "caption": "What I've learned: every weight, to change or erase"
+        },
+        {
+          "file": "scoops-05.jpg",
+          "alt": "Scoops' Colors window: twelve colours for each of the three pages, or one of your own",
+          "caption": "Colours: one for each page"
+        },
+        {
+          "file": "scoops-06.jpg",
+          "alt": "Scoops' About window with its icon, a grinning newsboy holding up a rolled newspaper",
+          "caption": "About Scoops"
+        }
+      ]
     }
   ]
 }
